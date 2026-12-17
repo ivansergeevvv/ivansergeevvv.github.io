@@ -3,233 +3,296 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Иван Сергеев — найду, где ваш бизнес теряет деньги</title>
-<meta name="description" content="Тотальный разбор бизнеса по 13 узлам и дорожная карта на 2–3 месяца. 16 лет своего бизнеса. Иван Сергеев, «Десантник о бизнесе».">
-<meta property="og:title" content="Иван Сергеев — найду, где ваш бизнес теряет деньги">
-<meta property="og:description" content="Разбор по 13 узлам и план по неделям, как вернуть деньги и время.">
-<meta name="theme-color" content="#0a2a4a">
+<title>Иван Сергеев — тотальная диагностика бизнеса по 13 узлам</title>
+<meta name="description" content="Тотальная диагностика по 13 ключевым узлам бизнеса и дорожная карта с пошаговым планом на каждую неделю. Иван Сергеев, «Десантник о бизнесе».">
+<meta property="og:title" content="Иван Сергеев — тотальная диагностика бизнеса">
+<meta property="og:description" content="13 ключевых узлов бизнеса и пошаговый план на каждую неделю. Начните с бесплатной диагностики.">
+<meta property="og:image" content="https://ivansergeevvv.github.io/img/ivan.jpg">
+<meta name="theme-color" content="#071f38">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--deep:#071f38;--navy:#0b3a66;--sky:#2ea8e6;--sky2:#7fd0f5;--green:#2f9e52;--gold:#f4b81c;--ink:#0d2238;--mut:#52657c;--soft:#eef7fc;--line:#d6e7f2;--white:#fff;--ease:cubic-bezier(.2,.8,.2,1)}
+:root{--deep:#071f38;--navy:#0b3a66;--sky:#2ea8e6;--sky2:#7fd0f5;--green:#2f9e52;--gold:#f4b81c;--ink:#0d2238;--mut:#52657c;--soft:#eef7fc;--line:#d6e7f2;--ease:cubic-bezier(.2,.8,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font:16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
-h1,h2,h3{font-family:"Russo One",Inter,sans-serif;font-weight:400;line-height:1.1;letter-spacing:-.01em}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--deep);overflow-x:hidden}
+h1,h2,h3,h4{font-family:"Russo One",Inter,sans-serif;font-weight:400;line-height:1.1}
 h2{font-size:clamp(28px,4.4vw,44px);margin-bottom:14px}
 h3{font-size:19px;margin-bottom:6px}
 a{color:inherit}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 section{padding:clamp(56px,8vw,96px) 0;position:relative}
-.lead{font-size:18px;color:var(--mut);max-width:680px}
+.lead{font-size:18px;color:var(--mut);max-width:700px}
 .kick{display:inline-block;font:600 12px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:10px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn{display:inline-flex;line-height:1.2;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:14px;font-weight:700;font-size:16px;text-decoration:none;transition:transform .25s var(--ease),box-shadow .25s,background .25s;text-align:center}
 .btn:hover{transform:translateY(-3px)}
 .btn.main{background:var(--gold);color:var(--deep);box-shadow:0 10px 26px rgba(244,184,28,.35)}
 .btn.main:hover{box-shadow:0 14px 34px rgba(244,184,28,.5)}
 .btn.alt{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.45)}
 .btn.alt:hover{background:rgba(255,255,255,.2)}
-.btn.dark{background:var(--navy);color:#fff}
+.btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--navy)}
 .btn svg{width:20px;height:20px;flex:none}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .stripes{height:8px;background:repeating-linear-gradient(90deg,var(--sky) 0 16px,#fff 16px 32px)}
-.green-line{height:6px;background:var(--green)}
-
-/* header */
 header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
-header.solid{background:rgba(7,31,56,.92);backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(0,0,0,.2)}
-.hd{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px;color:#fff}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+header.solid{background:rgba(7,31,56,.94);backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:72px;color:#fff}
+.logo{display:flex;align-items:center;gap:10px;flex:none}
 .logo b{font:400 17px "Russo One";display:block;line-height:1}
 .logo small{font-size:12px;color:var(--sky2)}
 .logo i{width:38px;height:38px;border-radius:50%;background:var(--sky);display:grid;place-items:center;flex:none}
-nav{display:flex;gap:22px;font-size:15px}
-nav a{text-decoration:none;opacity:.85;transition:opacity .2s}nav a:hover{opacity:1}
-.hd .btn{min-height:42px;padding:0 18px;font-size:14px}
-@media(max-width:860px){nav{display:none}}
+nav{display:flex;gap:6px;flex-wrap:nowrap}
+nav a{text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:nowrap;transition:background .25s,border-color .25s,color .25s}
+nav a:hover,nav a.on{background:#fff;color:var(--deep);border-color:#fff}
+.hd .btn{min-height:42px;padding:0 18px;font-size:14px;flex:none}
+@media(max-width:1100px){nav a{padding:7px 10px;font-size:13px}}
+@media(max-width:960px){
+ .hd{flex-wrap:wrap;padding-top:10px;padding-bottom:8px;row-gap:8px}
+ nav{order:3;overflow-x:auto;scrollbar-width:none;padding:0 20px 2px;margin:0 -20px;width:calc(100% + 40px)}
+ nav::-webkit-scrollbar{display:none}
+}
 @media(max-width:520px){.hd .btn{display:none}}
-
-/* hero */
-.hero{min-height:100vh;min-height:100svh;padding:110px 0 70px;color:#fff;overflow:hidden;background:linear-gradient(180deg,#061a30 0%,#0b3a66 48%,#1b7cc0 100%)}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;position:relative;z-index:2}
-.hero h1{font-size:clamp(36px,5.6vw,64px);margin-bottom:18px}
+.hero{position:sticky;top:0;z-index:0;min-height:100vh;min-height:100svh;padding:120px 0 90px;color:#fff;overflow:hidden;background:linear-gradient(180deg,#061a30 0%,#0b3a66 48%,#1b7cc0 100%)}
+@media(max-width:960px){.hero{padding-top:140px}}
+.hero .in{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;position:relative;z-index:2;will-change:transform,opacity}
+.hero h1{font-size:clamp(34px,5.4vw,62px);margin-bottom:18px}
 .hero h1 em{font-style:normal;color:var(--gold)}
-.hero p.sub{font-size:clamp(17px,2vw,20px);color:#cfe6f7;max-width:540px;margin-bottom:28px}
-.cta-row{display:flex;flex-wrap:wrap;gap:12px}
-.hint{font-size:13.5px;color:#9fc8e6;margin-top:14px}
-.hint b{color:var(--gold)}
+.hero p.sub{font-size:clamp(16px,1.9vw,19px);color:#cfe6f7;max-width:560px;margin-bottom:28px}
+.hero p.sub b{color:#fff}
 .facts{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px;list-style:none}
 .facts li{border-left:3px solid var(--green);padding:4px 0 4px 12px;font-size:13.5px;color:#b8d8ef;line-height:1.35}
 .facts b{display:block;font:400 30px "Russo One";color:#fff;margin-bottom:2px}
-@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.chute-box{max-width:330px;margin:10px auto 0}}
-.cloud{position:absolute;background:#fff;border-radius:999px;opacity:.07;filter:blur(2px);animation:drift linear infinite}
+@media(max-width:960px){.hero .in{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.chute-box{max-width:330px;margin:10px auto 0}}
+.cloud{position:absolute;background:#fff;border-radius:999px;opacity:.07;filter:blur(2px);animation:drift linear infinite;pointer-events:none}
 .cloud::before,.cloud::after{content:"";position:absolute;background:inherit;border-radius:50%}
 .cloud::before{width:55%;height:160%;left:15%;top:-70%}
 .cloud::after{width:40%;height:130%;right:12%;top:-50%}
 @keyframes drift{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
-
-/* parachute */
 .chute-box{position:relative;width:100%}
-.chute{width:100%;height:auto;display:block;animation:sway 7s ease-in-out infinite;transform-origin:50% 8%}
-@keyframes sway{0%,100%{transform:rotate(-3deg) translateY(0)}50%{transform:rotate(3deg) translateY(10px)}}
-.gore{cursor:pointer;transition:filter .25s,transform .25s;transform-box:fill-box;transform-origin:50% 100%}
+.sway{animation:sway 6s ease-in-out infinite;transform-origin:50% 0;will-change:transform}
+@keyframes sway{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(4deg) translateY(12px)}}
+.chute{width:100%;height:auto;display:block}
+.gore{cursor:pointer;transition:filter .25s}
 .gore:hover,.gore.on{filter:brightness(1.12) drop-shadow(0 0 8px rgba(244,184,28,.8))}
 .gore.on path{fill:var(--gold)!important}
-.chute-tip{margin:4px auto 0;width:min(100%,380px);min-height:66px;background:rgba(7,31,56,.85);border:1px solid rgba(127,208,245,.35);border-radius:14px;padding:12px 16px;font-size:14px;color:#dceefa;text-align:center;backdrop-filter:blur(6px);transition:opacity .3s}
+.chute-tip{margin:6px auto 0;width:min(100%,380px);min-height:70px;background:rgba(7,31,56,.85);border:1px solid rgba(127,208,245,.35);border-radius:14px;padding:12px 16px;font-size:14px;color:#dceefa;text-align:center;backdrop-filter:blur(6px)}
 .chute-tip b{color:var(--gold);font:400 15px "Russo One";display:block;margin-bottom:2px}
-
-/* pains */
+.scroll-hint{position:absolute;left:50%;bottom:50px;transform:translateX(-50%);width:26px;height:42px;border:2px solid rgba(255,255,255,.5);border-radius:14px;z-index:2}
+.scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:wheel 1.8s ease-in-out infinite}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
+@media(max-width:960px){.scroll-hint{display:none}}
+.sheet{position:relative;z-index:2;background:#fff;border-radius:34px 34px 0 0;margin-top:-40px;box-shadow:0 -24px 50px rgba(0,0,0,.28);overflow:hidden}
 .pains{background:var(--soft)}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:30px}
 .pain{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .3s var(--ease),box-shadow .3s}
 .pain:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,58,102,.12)}
-.pain .ic{width:42px;height:42px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:400 18px "Russo One";margin-bottom:12px}
+.ic{width:42px;height:42px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:400 18px "Russo One";margin-bottom:12px}
 .pain p{color:var(--mut);font-size:15px}
 .pain-out{margin-top:26px;font-size:18px;font-weight:600;padding:18px 22px;border-left:4px solid var(--gold);background:#fff;border-radius:0 14px 14px 0}
-
-/* method */
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px;counter-reset:s}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:34px}
 .step{position:relative;padding:26px 22px;border-radius:20px;background:linear-gradient(160deg,var(--navy),var(--deep));color:#fff;overflow:hidden}
 .step::after{content:"";position:absolute;right:-40px;top:-40px;width:120px;height:120px;border-radius:50%;background:var(--sky);opacity:.15}
 .step .tag{font:600 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
 .step h3{margin:8px 0}
 .step p{color:#c5def0;font-size:15px}
 .step .n{font:400 46px "Russo One";color:rgba(255,255,255,.12);position:absolute;right:18px;bottom:6px}
-@media(max-width:860px){.steps{grid-template-columns:1fr}}
-.nodes{margin-top:40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:10px}
-.node{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden;transition:border-color .25s,box-shadow .25s}
-.node button{all:unset;cursor:pointer;display:flex;align-items:center;gap:12px;width:100%;padding:14px 16px;box-sizing:border-box;font-weight:600}
-.node button i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--navy);display:grid;place-items:center;font:400 13px "Russo One";font-style:normal;transition:background .25s,color .25s}
-.node button span{flex:1}
-.node button u{text-decoration:none;color:var(--sky);font-size:20px;transition:transform .3s}
-.node .body{max-height:0;overflow:hidden;transition:max-height .4s var(--ease)}
-.node .body p{padding:0 16px 14px 58px;color:var(--mut);font-size:14.5px}
-.node.open{border-color:var(--sky);box-shadow:0 8px 22px rgba(46,168,230,.15)}
-.node.open button i{background:var(--gold);color:var(--deep)}
-.node.open button u{transform:rotate(45deg)}
-.usp{margin-top:22px;font-size:16px;color:var(--mut)}
-.usp b{color:var(--ink)}
-
-/* offer */
-.offer{background:linear-gradient(180deg,#fff,var(--soft))}
+@media(max-width:900px){.steps{grid-template-columns:1fr}}
+.ngrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;margin-top:56px;align-items:start}
+@media(max-width:900px){.ngrid{grid-template-columns:1fr;gap:18px}}
+.nside{position:sticky;top:110px}
+@media(max-width:900px){.nside{position:static}}
+.nside .big{font:400 clamp(70px,10vw,120px)/1 "Russo One";color:var(--navy)}
+.nside .big span{color:var(--gold)}
+.nside p{color:var(--mut);margin-top:8px}
+.nlist{border-top:1px solid var(--line)}
+.nd{border-bottom:1px solid var(--line);cursor:pointer;transition:background .3s}
+.nd .t{display:flex;align-items:center;gap:16px;padding:16px 8px}
+.nd .t i{flex:none;font:400 14px "Russo One";font-style:normal;color:var(--sky);width:28px}
+.nd .t b{flex:1;font:400 clamp(17px,2vw,21px) "Russo One";color:var(--ink);transition:color .25s}
+.nd .t u{text-decoration:none;flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;color:var(--sky);font-size:18px;transition:transform .35s var(--ease),background .25s,color .25s,border-color .25s}
+.nd .b{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.nd .b>div{overflow:hidden}
+.nd .b p{padding:0 8px 0 52px;color:var(--mut);font-size:15px}
+.nd .b p+p{margin-top:6px}
+.nd .b p:last-child{padding-bottom:18px}
+.nd .b em{font-style:normal;font-weight:700;color:var(--green)}
+.nd.open{background:var(--soft)}
+.nd.open .t b{color:var(--navy)}
+.nd.open .t u{transform:rotate(45deg);background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.nd.open .b{grid-template-rows:1fr}
+@media(hover:hover){.nd:hover{background:var(--soft)}.nd:hover .b{grid-template-rows:1fr}.nd:hover .t u{transform:rotate(45deg);background:var(--gold);border-color:var(--gold);color:var(--deep)}}
+.diag{background:var(--soft)}
+.dgrid{display:grid;grid-template-columns:420px 1fr;gap:24px;margin-top:30px;align-items:start}
+@media(max-width:960px){.dgrid{grid-template-columns:1fr}}
+.dark{background:linear-gradient(160deg,var(--deep),var(--navy));color:#fff;border-radius:26px;padding:28px;position:relative;overflow:hidden}
+.dark::before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:var(--sky);opacity:.14;right:-80px;top:-90px}
+.dark>*{position:relative}
+.dark .tag{font:600 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.zero{font:400 84px/1 "Russo One";margin:12px 0 4px}
+.zero small{font-size:44px;color:var(--gold)}
+.dark .ds{color:#c5def0;font-size:15px}
+.five{list-style:none;margin:20px 0 24px;border-top:1px solid rgba(255,255,255,.15)}
+.five li{display:flex;gap:14px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.15);font-size:15px}
+.five i{font:400 13px "Russo One";font-style:normal;color:var(--gold);min-width:20px;padding-top:2px}
+.five span{color:#9fc8e6;display:block;font-size:13px}
+.dright{display:grid;gap:14px}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:600px){.cards2{grid-template-columns:1fr}}
+.cd{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 20px;transition:transform .3s var(--ease),box-shadow .3s}
+.cd:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(11,58,102,.1)}
+.cd b{display:block;font:400 16px "Russo One";margin-bottom:4px;color:var(--navy)}
+.cd span{font-size:14px;color:var(--mut)}
+.chk{list-style:none;display:grid;gap:10px;margin-top:8px}
+.chk li{padding-left:32px;position:relative;font-size:15px}
+.chk li::before{content:"";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--green)}
+.chk li::after{content:"";position:absolute;left:7px;top:7px;width:8px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
+.key{display:flex;gap:16px;align-items:flex-start;background:var(--navy);color:#fff;border-radius:18px;padding:20px 22px}
+.key svg{flex:none;width:44px;height:44px}
+.key b{font:400 17px "Russo One";display:block;margin-bottom:4px;color:var(--gold)}
+.key span{color:#c5def0;font-size:15px}
+.blk-h{font:600 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--mut);margin-bottom:6px}
+.prow{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}
+@media(max-width:960px){.prow{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.prow{grid-template-columns:1fr}}
+.pc{border:1px solid var(--line);border-radius:20px;padding:22px;background:#fff;cursor:pointer;transition:border-color .3s,box-shadow .3s,transform .3s var(--ease)}
+.pc .num{font:400 36px "Russo One";color:var(--line);transition:color .3s}
+.pc h3{margin-top:6px}
+.pc .more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
+.pc .more>p{overflow:hidden;color:var(--mut);font-size:14.5px}
+.pc .hint2{font-size:12.5px;font-weight:700;color:var(--sky);margin-top:6px}
+.pc.open{border-color:var(--sky);box-shadow:0 12px 28px rgba(46,168,230,.15)}
+.pc.open .num{color:var(--gold)}
+.pc.open .more{grid-template-rows:1fr}
+.pc.open .more>p{padding-top:8px}
+.pc.open .hint2{display:none}
+@media(hover:hover){.pc:hover{border-color:var(--sky);transform:translateY(-4px);box-shadow:0 12px 28px rgba(46,168,230,.15)}.pc:hover .num{color:var(--gold)}.pc:hover .more{grid-template-rows:1fr}.pc:hover .more>p{padding-top:8px}.pc:hover .hint2{display:none}}
 .ogrid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;margin-top:30px;align-items:stretch}
-@media(max-width:860px){.ogrid{grid-template-columns:1fr}}
+@media(max-width:900px){.ogrid{grid-template-columns:1fr}}
 .got{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
-.got ul{list-style:none;display:grid;gap:12px;margin-top:10px}
-.got li{padding-left:34px;position:relative}
-.got li::before{content:"";position:absolute;left:0;top:2px;width:22px;height:22px;border-radius:50%;background:var(--green)}
-.got li::after{content:"";position:absolute;left:7px;top:8px;width:8px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
-.price{background:linear-gradient(160deg,var(--deep),var(--navy));color:#fff;border-radius:22px;padding:28px;position:relative;overflow:hidden;display:flex;flex-direction:column}
-.price::before{content:"";position:absolute;width:240px;height:240px;border-radius:50%;background:var(--sky);opacity:.14;right:-80px;top:-90px}
-.price>*{position:relative}
-.price .tag{font:600 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.price{display:flex;flex-direction:column}
 .price h3{font-size:24px;margin:8px 0 14px}
-.sum{font:400 clamp(46px,6vw,60px)/1 "Russo One";margin-bottom:6px}
+.sum{font:400 clamp(48px,6vw,62px)/1 "Russo One";margin-bottom:14px}
 .sum small{font-size:.5em;color:var(--gold)}
-.fast{display:inline-block;background:rgba(244,184,28,.15);border:1px solid rgba(244,184,28,.5);color:var(--gold);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;margin:6px 0 16px;align-self:flex-start}
-.price p{color:#c5def0;font-size:14.5px;margin-bottom:10px}
-.price .btn{margin-top:auto}
+.price p{color:#c5def0;font-size:15px;margin-bottom:10px}
+.price .btns{margin-top:auto;display:grid;gap:10px;padding-top:12px}
 .honest{margin-top:22px;padding:18px 22px;border-radius:16px;background:#fff;border:1px dashed var(--sky);font-size:15.5px}
 .honest b{color:var(--navy)}
-
-/* cases */
+.program{background:var(--deep);color:#fff}
+.program .lead{color:#c5def0}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+@media(max-width:900px){.mgrid{grid-template-columns:1fr}}
+.mo{border:1px solid rgba(127,208,245,.22);border-radius:22px;padding:24px;background:rgba(255,255,255,.04);transition:background .3s,transform .3s var(--ease)}
+.mo:hover{background:rgba(255,255,255,.08);transform:translateY(-4px)}
+.mo .m{font:600 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+.mo h3{margin:8px 0 12px;font-size:21px}
+.mo ul{list-style:none;display:grid;gap:8px}
+.mo li{padding-left:20px;position:relative;color:#d3e6f4;font-size:15px}
+.mo li::before{content:"";position:absolute;left:0;top:.5em;width:8px;height:8px;border-radius:50%;background:var(--sky)}
+.pfin{margin-top:22px;border-radius:18px;padding:20px 24px;background:linear-gradient(90deg,rgba(244,184,28,.16),rgba(47,158,82,.16));border:1px solid rgba(244,184,28,.4);font-size:16px}
+.pfin b{color:var(--gold)}
 .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:30px}
 .case{border-radius:20px;padding:24px;background:var(--soft);border:1px solid var(--line);transition:transform .3s var(--ease),box-shadow .3s}
 .case:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,58,102,.12)}
 .case .tag{font:600 12px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--green)}
-.case .ab{font:400 30px/1.1 "Russo One";margin:10px 0 8px;color:var(--navy)}
+.case .ab{font:400 28px/1.1 "Russo One";margin:10px 0 8px;color:var(--navy)}
 .case .ab span{color:var(--gold)}
 .case p{color:var(--mut);font-size:15px}
 .case.adv{background:linear-gradient(160deg,var(--navy),var(--deep));border:0;color:#fff}
 .case.adv .ab{color:#fff}.case.adv p{color:#c5def0}.case.adv .tag{color:var(--gold)}
-.cnote{margin-top:16px;font-size:13.5px;color:var(--mut)}
-
-/* about */
-.about{background:var(--deep);color:#fff;overflow:hidden}
-.agrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:start}
-@media(max-width:860px){.agrid{grid-template-columns:1fr}}
-.about .lead{color:#c5def0}
-.badge{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.case.me{background:#fff;border:2px solid var(--gold)}
+.case.me .tag{color:#a87900}
+.ch{font:400 22px "Russo One";margin:40px 0 0;color:var(--navy)}
+.rev{background:var(--soft)}
+.rbox{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;margin-top:26px}
+@media(max-width:760px){.rbox{grid-template-columns:1fr}}
+.rtags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.rtags span{background:var(--soft);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:600;color:var(--navy)}
+.about{background:var(--deep);color:#fff}
+.agrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:44px;align-items:start}
+@media(max-width:900px){.agrid{grid-template-columns:1fr}}
+.photo{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:3/4;box-shadow:0 24px 50px rgba(0,0,0,.4)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo::after{content:"";position:absolute;inset:auto 0 0 0;height:8px;background:repeating-linear-gradient(90deg,var(--sky) 0 16px,#fff 16px 32px)}
+.about .lead{color:#c5def0;margin-top:18px}
+.badge{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .badge div{border:1px solid rgba(127,208,245,.25);border-radius:16px;padding:14px 16px;background:rgba(255,255,255,.04)}
 .badge b{display:block;font:400 26px "Russo One";color:var(--gold)}
 .badge span{font-size:13.5px;color:#b8d8ef}
-.tl{list-style:none;position:relative;padding-left:28px}
-.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--sky),var(--green))}
-.tl li{position:relative;margin-bottom:20px}
-.tl li::before{content:"";position:absolute;left:-26px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--deep);border:3px solid var(--sky)}
+.tl{list-style:none;position:relative;padding-left:30px}
+.tl::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--sky),var(--green),var(--gold))}
+.tl li{position:relative;margin-bottom:18px}
+.tl li::before{content:"";position:absolute;left:-28px;top:5px;width:14px;height:14px;border-radius:50%;background:var(--deep);border:3px solid var(--sky)}
+.tl li.plan::before{border-color:var(--gold);border-style:dashed}
 .tl b{font:400 17px "Russo One";color:var(--sky2);display:block}
+.tl li.plan b{color:var(--gold)}
 .tl span{color:#d3e6f4;font-size:15px}
-
-/* faq */
 .faq details{border-bottom:1px solid var(--line);padding:18px 0}
 .faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";font:400 24px/1 "Russo One";color:var(--sky);transition:transform .3s}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{color:var(--mut);margin-top:10px;max-width:780px}
-
-/* final */
 .final{background:linear-gradient(180deg,#1b7cc0,#0b3a66 60%,#061a30);color:#fff;text-align:center;overflow:hidden}
 .final h2{font-size:clamp(30px,5vw,50px)}
 .final p{color:#cfe6f7;font-size:18px;max-width:620px;margin:0 auto 26px}
-.final .cta-row{justify-content:center}
-.code{display:inline-block;font:400 22px "Russo One";letter-spacing:.08em;background:var(--gold);color:var(--deep);padding:4px 14px;border-radius:10px;margin:0 4px}
-footer{background:#041427;color:#8fb3cf;font-size:13.5px;padding:26px 0}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
-footer a{color:#cfe6f7}
-
-/* floating */
-.float{position:fixed;right:16px;bottom:16px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--sky);display:grid;place-items:center;box-shadow:0 10px 26px rgba(46,168,230,.5);transform:scale(0);transition:transform .35s var(--ease)}
+.final .row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.marq{background:var(--gold);color:var(--deep);overflow:hidden;white-space:nowrap;padding:14px 0}
+.marq div{display:inline-flex;animation:marq 45s linear infinite}
+.marq span{font:400 18px "Russo One";padding:0 22px;position:relative}
+.marq span::after{content:"";position:absolute;right:-4px;top:50%;width:8px;height:8px;margin-top:-4px;border-radius:50%;background:var(--navy)}
+@keyframes marq{to{transform:translateX(-50%)}}
+footer{background:#041427;color:#8fb3cf;font-size:14px;padding:28px 0 96px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;align-items:center}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:#fff;padding:9px 16px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-weight:600;font-size:14px;transition:background .25s}
+.soc a:hover{background:var(--sky)}
+.soc svg{width:16px;height:16px}
+.float{position:fixed;right:16px;bottom:16px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--sky);display:grid;place-items:center;box-shadow:0 10px 26px rgba(46,168,230,.5);transform:scale(0);transition:transform .35s var(--ease)}
 .float.show{transform:scale(1)}
 .float svg{width:28px;height:28px}
 .float::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--sky);animation:ping 2.4s ease-out infinite}
 @keyframes ping{from{transform:scale(.9);opacity:.8}to{transform:scale(1.4);opacity:0}}
-
-/* reveal */
 .rv{opacity:0;transform:translateY(28px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marq div,.cloud{animation:none}}
 </style>
 </head>
 <body>
 
 <header id="hdr"><div class="wrap hd">
- <a class="logo" href="#top"><i><svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 11a10 9 0 0 1 20 0z" fill="#fff"/><path d="M2 11l10 10M22 11 12 21M8 11l4 10M16 11l-4 10" stroke="#fff" stroke-width="1.2" fill="none"/></svg></i><span><b>Иван Сергеев</b><small>Десантник о бизнесе</small></span></a>
- <nav><a href="#method">Как работаю</a><a href="#offer">Разбор</a><a href="#cases">Кейсы</a><a href="#about">Обо мне</a><a href="#faq">Вопросы</a></nav>
- <a class="btn main" href="https://t.me/ivansergeevvv_RoBot" target="_blank" rel="noopener">Экспресс-проверка</a>
+ <div class="logo"><i><svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 11a10 9 0 0 1 20 0z" fill="#fff"/><path d="M2 11l10 10M22 11 12 21M8 11l4 10M16 11l-4 10" stroke="#fff" stroke-width="1.2" fill="none"/></svg></i><span><b>Иван Сергеев</b><small>Десантник о бизнесе</small></span></div>
+ <nav id="nav"><a href="#diag">Диагностика</a><a href="#process">Как проходит</a><a href="#razbor">Разбор</a><a href="#cases">Кейсы</a><a href="#reviews">Отзывы</a><a href="#about">Обо мне</a><a href="#faq">Вопросы</a></nav>
+ <a class="btn main js-bot" href="#">Бесплатная диагностика</a>
 </div></header>
 
-<!-- HERO -->
 <section class="hero" id="top">
  <div class="cloud" style="top:16%;width:260px;height:60px;animation-duration:70s"></div>
  <div class="cloud" style="top:58%;width:340px;height:70px;animation-duration:95s;animation-delay:-40s"></div>
  <div class="cloud" style="top:80%;width:200px;height:46px;animation-duration:60s;animation-delay:-20s"></div>
- <div class="wrap">
+ <div class="wrap in" id="heroIn">
   <div>
-   <div class="kick" style="color:var(--sky2)">Тотальный разбор бизнеса</div>
+   <div class="kick" style="color:var(--sky2)">Тотальная диагностика бизнеса</div>
    <h1>Найду, где ваш бизнес теряет <em>деньги и время</em></h1>
-   <p class="sub">Проходим 13 узлов бизнеса, ни один не пропускаем. На руках — план по неделям, как вернуть деньги и перестать тушить пожары.</p>
-   <div class="cta-row">
-    <a class="btn main" href="https://t.me/ivansergeevvv_RoBot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></svg>Бесплатная экспресс-проверка</a>
-    <a class="btn alt" href="https://t.me/ivan_sergeev_biz" target="_blank" rel="noopener">Написать ассистенту</a>
-   </div>
-   <p class="hint">Ассистенту напишите одно слово — <b>«СИСТЕМА»</b></p>
+   <p class="sub">Проходим <b>13 ключевых узлов</b> вашего бизнеса. На руках — дорожная карта с пошаговым планом на каждую неделю: перестать тушить пожары, высвободить своё время, научиться делегировать и вырастить выручку и доход.</p>
+   <a class="btn main js-bot" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></svg>Бесплатная экспресс-диагностика</a>
    <ul class="facts">
-    <li><b data-count="16">16</b>лет в своём бизнесе</li>
+    <li><b data-count="16">16</b>лет в предпринимательстве</li>
     <li><b data-count="8">8</b>магазинов и сервисный центр</li>
     <li><b data-count="10">10</b>потоков наставничества</li>
     <li><b data-count="1000" data-plus>1000+</b>предпринимателей в сообществе</li>
    </ul>
   </div>
   <div class="chute-box">
-   <svg class="chute" id="chute" viewBox="0 0 400 385" role="img" aria-label="Купол парашюта из 13 секций — 13 узлов бизнеса"></svg>
-   <div class="chute-tip" id="tip"><b>13 узлов бизнеса</b>Нажмите на секцию купола</div>
+   <div class="sway"><svg class="chute" id="chute" viewBox="0 0 400 385" role="img" aria-label="Купол парашюта из 13 секций — 13 узлов бизнеса"></svg></div>
+   <div class="chute-tip" id="tip"><b>13 ключевых узлов</b>Нажмите на секцию купола</div>
   </div>
  </div>
+ <div class="scroll-hint" aria-hidden="true"></div>
 </section>
-<div class="stripes"></div><div class="green-line"></div>
 
-<!-- PAINS -->
+<main class="sheet">
+<div class="stripes"></div>
+
 <section class="pains">
  <div class="wrap">
   <div class="kick rv">Знакомо?</div>
@@ -244,31 +307,96 @@ footer a{color:#cfe6f7}
  </div>
 </section>
 
-<!-- METHOD -->
 <section id="method">
  <div class="wrap">
   <div class="kick rv">Как я работаю</div>
   <h2 class="rv">Разведка → боевая задача → доклад</h2>
-  <p class="lead rv">Не курс и не набор советов. Разбираю именно ваш бизнес и даю план, который можно выполнять с понедельника.</p>
+  <p class="lead rv">Не курс и не набор советов. Разбираю именно ваш бизнес и даю пошаговый план, который можно выполнять с понедельника.</p>
   <div class="steps">
    <div class="step rv"><div class="tag">Разведка</div><h3>Тотальный разбор</h3><p>1–2 встречи по 1,5–2 часа. Проходим все 13 узлов, самооценку сверяем с цифрами.</p><div class="n">01</div></div>
-   <div class="step rv"><div class="tag">Боевая задача</div><h3>Дорожная карта</h3><p>Где ваши деньги, главное ограничение роста и план на 2–3 месяца: шаг, ответственный, срок.</p><div class="n">02</div></div>
-   <div class="step rv"><div class="tag">Доклад</div><h3>Контроль по неделям</h3><p>Таблица план-факт: что сделано и к чему привело. Если продолжаем работу — сверяемся каждую неделю.</p><div class="n">03</div></div>
+   <div class="step rv"><div class="tag">Боевая задача</div><h3>Дорожная карта</h3><p>Главное ограничение роста и пошаговый план на 2–3 месяца: шаг, ответственный, срок.</p><div class="n">02</div></div>
+   <div class="step rv"><div class="tag">Доклад</div><h3>Контроль по неделям</h3><p>Таблица план-факт: что сделано и к чему привело. Каждую неделю видно, где вы.</p><div class="n">03</div></div>
   </div>
-  <div class="nodes" id="nodes"></div>
-  <p class="usp rv"><b>Ни один узел не пропускаем</b>, даже если вы считаете его сильным. Часто деньги лежат именно там.</p>
+  <div class="ngrid">
+   <div class="nside rv">
+    <div class="big">13<span>.</span></div>
+    <h3 style="font-size:24px">ключевых узлов бизнеса</h3>
+    <p>Ни один не пропускаем, даже если вы считаете его сильным. Часто деньги лежат именно там. Наведите на узел или нажмите — откроется, что смотрим и зачем.</p>
+   </div>
+   <div class="nlist" id="nlist"></div>
+  </div>
  </div>
 </section>
 
-<!-- OFFER -->
-<section class="offer" id="offer">
+<section class="diag" id="diag">
  <div class="wrap">
-  <div class="kick rv">Первый шаг</div>
-  <h2 class="rv">Тотальный разбор + дорожная карта</h2>
+  <div class="kick rv">Первый шаг — бесплатно</div>
+  <h2 class="rv">Бесплатная экспресс-диагностика</h2>
+  <p class="lead rv">Проверяем 5 блоков, которые чаще всего проседают у предпринимателей, с которыми я уже проводил разборы. Пара минут ответов — и понятно, где ваш бизнес сейчас.</p>
+  <div class="dgrid">
+   <div class="dark rv">
+    <div class="tag">Цена экспресс-диагностики</div>
+    <div class="zero">0 <small>₽</small></div>
+    <p class="ds">5 вопросов и один свободный — о том, что болит сильнее всего.</p>
+    <ol class="five">
+     <li><i>01</i><div>Деньги и учёт<span>видите ли вы, сколько остаётся и куда уходит</span></div></li>
+     <li><i>02</i><div>Заявки и реклама<span>откуда приходят клиенты и окупается ли реклама</span></div></li>
+     <li><i>03</i><div>Продажи<span>кто закрывает сделки и где клиенты отваливаются</span></div></li>
+     <li><i>04</i><div>Команда и операционка<span>что держится на вас, а что работает без вас</span></div></li>
+     <li><i>05</i><div>Продукт и услуга<span>что тащит прибыль и где тесно</span></div></li>
+    </ol>
+    <a class="btn main js-bot" href="#" style="width:100%">Пройти бесплатную диагностику</a>
+   </div>
+   <div class="dright">
+    <div class="cards2">
+     <div class="cd rv"><b>Исходная точка</b><span>Где бизнес сейчас по пяти главным блокам — без самообмана.</span></div>
+     <div class="cd rv"><b>Главная утечка</b><span>Блок, где вы, скорее всего, теряете больше всего денег или времени.</span></div>
+     <div class="cd rv"><b>Что держится на вас</b><span>Где вы — узкое горлышко и что можно передать команде.</span></div>
+     <div class="cd rv"><b>С чего начать</b><span>Понимание, нужен ли вам полный разбор по 13 узлам.</span></div>
+    </div>
+    <div class="cd rv">
+     <div class="blk-h">Подходит, если</div>
+     <ul class="chk">
+      <li>У вас действующий бизнес с продажами от 1 млн ₽ в месяц</li>
+      <li>Вы готовы внедрять и действовать, а не просто послушать</li>
+      <li>Есть команда — или вы пока всё делаете сами, но готовы нанять и научиться делегировать</li>
+     </ul>
+    </div>
+    <div class="cd rv">
+     <div class="blk-h">В работе выстраиваем</div>
+     <ul class="chk">
+      <li>Систему найма — начиная с ассистента, если его ещё нет</li>
+      <li>Систему постановки задач и контроля</li>
+      <li>Систему адаптации любых новых сотрудников</li>
+     </ul>
+    </div>
+    <div class="key rv"><svg viewBox="0 0 48 48" fill="none"><circle cx="16" cy="24" r="9" stroke="#f4b81c" stroke-width="3"/><path d="M25 24h18m-6 0v7m-6-7v5" stroke="#f4b81c" stroke-width="3" stroke-linecap="round"/></svg><div><b>Ключи от управления</b><span>Вы понимаете, что происходит в бизнесе, и сами решаете, куда двигаться дальше.</span></div></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="process">
+ <div class="wrap">
+  <div class="kick rv">Как проходит тотальная диагностика</div>
+  <h2 class="rv">От брифа до дорожной карты</h2>
+  <div class="prow">
+   <div class="pc rv" tabindex="0"><div class="num">01</div><h3>Бриф</h3><div class="hint2">подробнее</div><div class="more"><p>Вы заполняете анкету по 13 узлам: оценка каждого и пара открытых вопросов. Это 20–30 минут.</p></div></div>
+   <div class="pc rv" tabindex="0"><div class="num">02</div><h3>Вопросы под вас</h3><div class="hint2">подробнее</div><div class="more"><p>По брифу готовлю индивидуальные вопросы под вашу нишу и состояние бизнеса — чтобы на встрече копать глубже, а не знакомиться.</p></div></div>
+   <div class="pc rv" tabindex="0"><div class="num">03</div><h3>Встреча 1,5–2 часа</h3><div class="hint2">подробнее</div><div class="more"><p>Проходим все 13 узлов, сверяем ощущения с цифрами, находим главное ограничение роста. Встреча записывается.</p></div></div>
+   <div class="pc rv" tabindex="0"><div class="num">04</div><h3>Дорожная карта</h3><div class="hint2">подробнее</div><div class="more"><p>Пошаговый план на 2–3 месяца по неделям, быстрая победа на первую неделю и таблица план-факт.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="razbor" style="background:var(--soft)">
+ <div class="wrap">
+  <div class="kick rv">Тотальный разбор</div>
+  <h2 class="rv">Разбор по 13 узлам + дорожная карта</h2>
   <div class="ogrid">
    <div class="got rv">
     <h3>Что останется у вас на руках</h3>
-    <ul>
+    <ul class="chk" style="margin-top:14px">
      <li>Где бизнес теряет и недозарабатывает деньги</li>
      <li>Одно главное ограничение, которое держит рост</li>
      <li>Быстрая победа на первую неделю</li>
@@ -277,21 +405,35 @@ footer a{color:#cfe6f7}
      <li>Запись и расшифровка встречи</li>
     </ul>
    </div>
-   <div class="price rv">
+   <div class="dark price rv">
     <div class="tag">Стоимость разбора</div>
-    <h3>Разбор по 13 узлам</h3>
-    <div class="sum">30 000 <small>₽</small></div>
-    <div class="fast">25 000 ₽ при оплате в течение 3 дней</div>
-    <p>Если продолжим работу, сумма засчитывается в первый месяц сопровождения.</p>
-    <p>Не готовы платить сразу — начните с бесплатной экспресс-проверки в боте.</p>
-    <a class="btn main" href="https://t.me/ivansergeevvv_RoBot" target="_blank" rel="noopener">Начать с экспресс-проверки</a>
+    <h3>Тотальный разбор</h3>
+    <div class="sum">29 900 <small>₽</small></div>
+    <p>1–2 встречи по 1,5–2 часа, все 13 узлов, дорожная карта с пошаговым планом на каждую неделю.</p>
+    <div class="btns">
+     <a class="btn main js-bot" href="#">Начать с бесплатной диагностики</a>
+     <a class="btn alt js-me" data-text="Хочу на тотальный разбор. СИСТЕМА" href="#">Записаться на разбор</a>
+    </div>
    </div>
   </div>
-  <div class="honest rv"><b>Честное условие.</b> Если на разборе увижу, что дальше работа со мной вам не окупится, скажу прямо. Продолжаю только с теми, кто готов внедрять сам.</div>
+  <div class="honest rv"><b>Честное условие.</b> Если на разборе увижу, что дальше работа со мной вам не окупится, скажу прямо. Продолжаю только с теми, кто готов внедрять сам или силами своей команды.</div>
  </div>
 </section>
 
-<!-- CASES -->
+<section class="program" id="program">
+ <div class="wrap">
+  <div class="kick rv" style="color:var(--gold)">После разбора — по желанию</div>
+  <h2 class="rv">Сопровождение: 12 недель с еженедельными встречами</h2>
+  <p class="lead rv">Если хотите внедрять не в одиночку — идём по дорожной карте вместе. Каждую неделю встреча: что сделано, к чему привело, что дальше.</p>
+  <div class="mgrid">
+   <div class="mo rv"><div class="m">Недели 1–4</div><h3>Порядок в цифрах</h3><ul><li>Ключевые цифры бизнеса на одном экране</li><li>Быстрые победы из дорожной карты</li><li>Найм ассистента, если его ещё нет</li></ul></div>
+   <div class="mo rv"><div class="m">Недели 5–8</div><h3>Команда и делегирование</h3><ul><li>Система постановки задач и контроля</li><li>Передаём команде то, что держалось на вас</li><li>Адаптация новых сотрудников</li></ul></div>
+   <div class="mo rv"><div class="m">Недели 9–12</div><h3>Рост</h3><ul><li>Запускаем точки роста из карты</li><li>Еженедельный план-факт без вашего ручного контроля</li><li>Высвобожденное время — на стратегию</li></ul></div>
+  </div>
+  <div class="pfin rv"><b>К концу 12 недель:</b> бизнес меньше зависит от вас, вы видите цифры каждую неделю и понимаете, куда двигаться дальше.</div>
+ </div>
+</section>
+
 <section id="cases">
  <div class="wrap">
   <div class="kick rv">Результаты</div>
@@ -300,122 +442,161 @@ footer a{color:#cfe6f7}
   <div class="cgrid">
    <div class="case adv rv"><div class="tag">Эдвайзерство · логистика</div><div class="ab"><span data-count="12" data-plus>12+</span> → 5 ч</div><p>Алексей работал больше 12 часов в день. Наняли сотрудников и ассистента, выстроили делегирование — теперь около 5 часов.</p></div>
    <div class="case adv rv"><div class="tag">Эдвайзерство · найм и делегирование</div><div class="ab">Заболел — <span>не упало</span></div><p>Михаил всё делал сам: заболел — заказы падали. Выстроили найм и постановку задач. В октябре заболел снова — выручка, заказы и прибыль не просели.</p></div>
-   <div class="case rv"><div class="tag">Маркетплейсы · посуда</div><div class="ab">1,4 → <span>9 млн</span></div><p>Выручка в месяц: 1,4 млн за первые 2 недели, около 4 млн через 2 месяца, 9 млн через 7 месяцев после разбора.</p></div>
+   <div class="case rv"><div class="tag">Маркетплейсы · посуда</div><div class="ab">1,4 → <span>9 млн</span></div><p>Выручка: 1,4 млн за первые 2 недели, около 4 млн через 2 месяца, 9 млн в месяц через 7 месяцев после разбора.</p></div>
    <div class="case rv"><div class="tag">Маркетплейсы · своё производство</div><div class="ab">2 → <span>6 млн</span></div><p>Четыре года стояли на 2 млн в месяц. Убрали лишний ассортимент, переписали карточки, настроили рекламу на целевого покупателя.</p></div>
    <div class="case rv"><div class="tag">Маркетплейсы · сумки</div><div class="ab">1 → <span>3 млн</span></div><p>За 2 месяца. Остатков при прежних продажах хватило бы на годы — убрали слабые товары и переработали рекламу.</p></div>
-   <div class="case rv"><div class="tag">Своя розница · карантин 2020</div><div class="ab">2 недели</div><p>Нашёл постановление о товарах первой необходимости и открыл магазины, когда вокруг работали только аптеки и продукты.</p></div>
+  </div>
+  <div class="ch rv">Мои личные кейсы</div>
+  <div class="cgrid" style="margin-top:14px">
+   <div class="case me rv"><div class="tag">2013 · розница</div><div class="ab">×3 <span>за 3 месяца</span></div><p>Купил магазин косметики, который работал уже 2 года, и за первые 3 месяца утроил продажи.</p></div>
+   <div class="case me rv"><div class="tag">2023 · маркетплейсы</div><div class="ab">1,5 млн <span>за 1,5 месяца</span></div><p>Зашёл в совершенно новую нишу одежды через аналитику — и сделал 1,5 млн ₽ выручки в первые полтора месяца.</p></div>
+   <div class="case me rv"><div class="tag">2022 · наставник</div><div class="ab">1 совет <span>окупил 1,5 млн</span></div><p>Заплатил за наставничество 1,5 млн ₽ — и одним советом окупил вложения: рекордная выручка с первого же месяца за все 12 лет бизнеса. Подробнее расскажу на встрече.</p></div>
   </div>
  </div>
 </section>
 
-<!-- ABOUT -->
+<section class="rev" id="reviews">
+ <div class="wrap">
+  <div class="kick rv">Отзывы</div>
+  <h2 class="rv">Что говорят клиенты</h2>
+  <div class="rbox rv">
+   <div>
+    <h3 style="font-size:22px">Отдельный канал с отзывами</h3>
+    <p style="color:var(--mut);margin-top:6px">Видео-отзывы, скрины переписок и итоговые отчёты клиентов — без монтажа, как есть.</p>
+    <div class="rtags"><span>Видео-отзывы</span><span>Скрины переписок</span><span>Итоговые отчёты</span><span>Логистика</span><span>Маркетплейсы</span></div>
+   </div>
+   <a class="btn line" href="https://t.me/sergeev_feedback" target="_blank" rel="noopener">Смотреть отзывы →</a>
+  </div>
+ </div>
+</section>
+
 <section class="about" id="about">
  <div class="wrap agrid">
   <div>
-   <div class="kick rv" style="color:var(--gold)">Обо мне</div>
-   <h2 class="rv">Иван Сергеев</h2>
-   <p class="lead rv">Тольятти. Служил в спецназе ВДВ. В своём бизнесе с 2010 года. Всё, о чём говорю, проверил своими деньгами: открывал, растил и закрывал бизнесы — и знаю цену каждой ошибки.</p>
+   <div class="photo rv"><img src="img/ivan.jpg" alt="Иван Сергеев с дипломом премии «Предприниматель года»"></div>
    <div class="badge rv">
-    <div><b data-count="16">16</b><span>лет в своём бизнесе</span></div>
+    <div><b data-count="16">16</b><span>лет в предпринимательстве</span></div>
+    <div><b data-count="89">89</b><span>прыжков с парашютом</span></div>
     <div><b>6,5 млн ₽</b><span>вложил в своё обучение</span></div>
-    <div><b data-count="10">10</b><span>потоков наставником в бизнес-клубе «Терра»</span></div>
-    <div><b data-count="1000" data-plus>1000+</b><span>предпринимателей Тольятти в сообществе</span></div>
+    <div><b data-count="1000" data-plus>1000+</b><span>предпринимателей в сообществе, которое создал</span></div>
    </div>
   </div>
-  <ul class="tl">
-   <li class="rv"><b>2010</b><span>Первый бизнес — прокат велосипедов. Дальше автомойка, сервис техники Apple, магазины аксессуаров.</span></li>
-   <li class="rv"><b>Розница</b><span>Развил сеть магазинов японских и корейских товаров в двух городах. Всего было 8 магазинов и сервисный центр.</span></li>
-   <li class="rv"><b>2020</b><span>Карантин: через 2 недели открыл магазины, когда вокруг работали только аптеки и продукты.</span></li>
-   <li class="rv"><b>Маркетплейсы</b><span>Вышел с третьей попытки. Свой бренд одежды: от тестовой партии в 500 штук до 4,5 млн ₽ выручки в месяц на пике.</span></li>
-   <li class="rv"><b>2026</b><span>Посчитал экономику после роста комиссий и остановил пошив. Вовремя остановиться — тоже управленческое решение.</span></li>
-  </ul>
+  <div>
+   <div class="kick rv" style="color:var(--gold)">Обо мне</div>
+   <h2 class="rv">Иван Сергеев</h2>
+   <p class="lead rv">Служил в спецназе ВДВ. Предприниматель с 2010 года. Всё, о чём говорю, проверил своими деньгами: открывал, растил, закрывал и продавал бизнесы — и знаю цену каждой ошибки. Прошёл кризисы 2014, 2020 и 2022 годов. Наставник 10 потоков бизнес-клуба «Терра».</p>
+   <ul class="tl" style="margin-top:28px">
+    <li class="rv"><b>2010</b><span>Первые бизнесы: прокат велосипедов и управляющая компания в сфере ЖКХ.</span></li>
+    <li class="rv"><b>2012</b><span>Автомойка, затем сервисный центр техники Apple и магазин аксессуаров.</span></li>
+    <li class="rv"><b>2013</b><span>Купил магазин косметики и за первые 3 месяца утроил продажи.</span></li>
+    <li class="rv"><b>2014</b><span>Начал развивать сеть — и сразу кризис: санкции и скачок доллара при импортных закупках.</span></li>
+    <li class="rv"><b>2020</b><span>Карантин и закрытые ТЦ. Научились работать в новых условиях: выручка выросла, выкупили магазины конкурентов и открыли ещё 2 в другом городе. Пока конкуренты закрывались — мы расширялись.</span></li>
+    <li class="rv"><b>2021</b><span>Первый выход на маркетплейсы — подарочные наборы косметики.</span></li>
+    <li class="rv"><b>2022</b><span>Новый скачок валют вернул фокус в офлайн. Рекордная выручка сети за все годы.</span></li>
+    <li class="rv"><b>2023</b><span>Повторный заход на маркетплейсы — в совершенно новую нишу одежды, чисто через аналитику.</span></li>
+    <li class="rv"><b>2026</b><span>Атаки БПЛА и пожары на складах маркетплейсов — потерял более 85% товарных остатков. С травмой после хоккея провёл 2 потока 90-дневных челленджей: отжимания и пресс. Вернул себя в ресурс, пересобрался и продолжил.</span></li>
+    <li class="rv plan"><b>2027 · план</b><span>Готовлю к запуску свой бренд уходовой косметики.</span></li>
+   </ul>
+  </div>
  </div>
 </section>
 
-<!-- FAQ -->
 <section class="faq" id="faq">
  <div class="wrap" style="max-width:880px">
   <div class="kick rv">Вопросы</div>
   <h2 class="rv">Частые вопросы</h2>
-  <details class="rv"><summary>Чем вы отличаетесь от консультанта-теоретика?</summary><p>16 лет своего бизнеса: магазины, сервис, свой бренд на маркетплейсах и ошибки, за которые заплатил своими деньгами. Я не продаю курс — я разбираю ваш бизнес и даю план под ваши цифры.</p></details>
-  <details class="rv"><summary>Что, если у меня не маркетплейсы?</summary><p>Метод про бизнес целиком: управление, команда, продажи, деньги. Кейсы эдвайзерства выше — логистика и найм, а не маркетплейсы.</p></details>
-  <details class="rv"><summary>Я не в Тольятти. Можно онлайн?</summary><p>Да, встречи по видеосвязи. Если по пути — встречаемся вживую.</p></details>
-  <details class="rv"><summary>Мои цифры кто-то увидит?</summary><p>Нет. Ваши цифры и названия не попадают в публичный контент без вашего согласия.</p></details>
+  <details class="rv"><summary>Чем вы отличаетесь от консультанта-теоретика?</summary><p>16 лет своего бизнеса: розница, сервис, свой бренд на маркетплейсах и ошибки, за которые заплатил своими деньгами. Я не продаю курс — я разбираю ваш бизнес и даю план под ваши цифры.</p></details>
+  <details class="rv"><summary>Что, если у меня не маркетплейсы?</summary><p>Метод про бизнес целиком: управление, команда, продажи, деньги. Кейсы эдвайзерства выше — логистика и найм, а не маркетплейсы. Я постоянно участвую в бизнес-мероприятиях и мастермайндах, в моём окружении много успешных предпринимателей из разных ниш, и мы делимся опытом. Это даёт большую насмотренность.</p></details>
+  <details class="rv"><summary>Встречи онлайн или вживую?</summary><p>Встречи проходят онлайн, по видеосвязи — из любого города. Если удобнее встретиться лично и это по пути — договоримся.</p></details>
+  <details class="rv"><summary>Мои цифры никуда не уйдут?</summary><p>Заключаем договор и NDA. Вашей информацией владеете только вы и я. Никакие цифры и данные не попадут к конкурентам или в публичный контент.</p></details>
   <details class="rv"><summary>Нет времени на ещё одну задачу.</summary><p>Поэтому шаги в карте не длиннее недели, а первыми идут важные и лёгкие. Часть работы можно делать с вашим управляющим.</p></details>
-  <details class="rv"><summary>С чего начать, если пока не готов платить?</summary><p>С бесплатной экспресс-проверки в боте: пара минут ответов — и понятно, есть ли смысл в полном разборе.</p></details>
+  <details class="rv"><summary>Я никогда не работал с наставником или экспертом. С чего начать?</summary><p>С бесплатной экспресс-диагностики: 5 вопросов о ключевых блоках бизнеса. По ответам станет понятно, где вы сейчас и нужен ли вам полный разбор по 13 узлам.</p></details>
  </div>
 </section>
 
-<!-- FINAL -->
 <section class="final">
  <div class="cloud" style="top:20%;width:300px;height:64px;animation-duration:80s;animation-delay:-30s"></div>
  <div class="wrap" style="position:relative;z-index:2">
-  <h2 class="rv">Начнём с короткой проверки</h2>
-  <p class="rv">Пройдите экспресс-проверку в боте или напишите ассистенту слово <span class="code">СИСТЕМА</span></p>
-  <div class="cta-row rv">
-   <a class="btn main" href="https://t.me/ivansergeevvv_RoBot" target="_blank" rel="noopener">Бот: экспресс-проверка</a>
-   <a class="btn alt" href="https://t.me/ivan_sergeev_biz" target="_blank" rel="noopener">Ассистент в Telegram</a>
+  <h2 class="rv">Начнём с бесплатной диагностики</h2>
+  <p class="rv">Пара минут ответов — и вы увидите, где ваш бизнес сейчас и что делать первым.</p>
+  <div class="row rv">
+   <a class="btn main js-bot" href="#">Бесплатная экспресс-диагностика</a>
+   <a class="btn alt js-me" href="#">Написать мне в Telegram</a>
   </div>
  </div>
 </section>
-<div class="stripes"></div>
+
+<div class="marq" aria-hidden="true"><div id="marq"></div></div>
 <footer><div class="wrap">
  <span>© 2026 Иван Сергеев · Десантник о бизнесе</span>
- <span><a href="https://t.me/ivansergeevlife" target="_blank" rel="noopener">Telegram-канал</a></span>
+ <div class="soc">
+  <a href="https://t.me/ivansergeevlife" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></svg>Telegram-канал</a>
+  <a href="https://t.me/sergeev_feedback" target="_blank" rel="noopener">Отзывы</a>
+  <a class="js-me" href="#">Написать мне</a>
+ </div>
 </div></footer>
+</main>
 
-<a class="float" id="float" href="https://t.me/ivansergeevvv_RoBot" target="_blank" rel="noopener" aria-label="Открыть бота в Telegram"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></svg></a>
+<a class="float js-bot" id="float" href="#" aria-label="Бесплатная диагностика в Telegram"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></svg></a>
 
 <script>
 (()=>{
-const N=[
- ['Личное состояние','Ваша энергия, фокус и время. Собственник на пределе — первое ограничение бизнеса.'],
- ['Культура и ценности','На чём держится команда, ради чего работает и как принимаются решения.'],
- ['Управление','Кто за что отвечает, как ставятся задачи и проверяется результат.'],
- ['Подрядчики','Поставщики, сервисы, фрилансеры: условия, зависимость, где переплачиваете.'],
- ['Маркетинг','Кто ваш клиент, почему покупает и где вас находит.'],
- ['Реклама','Сколько стоит клиент и какие каналы окупаются, а какие едят деньги.'],
- ['Продажи','Воронка, скрипты, конверсия, работа с повторными покупками.'],
- ['Кадры','Найм, обучение, мотивация. Кого не хватает и кто лишний.'],
- ['Продукт','Ассортимент и услуги: что тащит прибыль, а что живёт за её счёт.'],
- ['Процессы','Что записано и повторяемо, а что держится на конкретных людях.'],
- ['Оптимизация','Лишние расходы, потери и узкие места в операционке.'],
- ['Инвестиции','Куда направлять деньги, сроки окупаемости, оборотка.'],
- ['Технологии','Учёт, автоматизация, AI: что сэкономит часы команды.']
-];
-/* accordion */
-const box=document.getElementById('nodes');
-N.forEach((n,i)=>{const d=document.createElement('div');d.className='node rv';d.innerHTML=`<button aria-expanded="false"><i>${i+1}</i><span>${n[0]}</span><u>+</u></button><div class="body"><p>${n[1]}</p></div>`;
- const b=d.querySelector('button'),body=d.querySelector('.body');
- b.onclick=()=>{const o=d.classList.toggle('open');b.setAttribute('aria-expanded',o);body.style.maxHeight=o?body.scrollHeight+'px':0;pick(i,false)};box.append(d)});
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const BOT='https://t.me/ivansergeevvv_RoBot',ME='ivan_sergeev_biz',DEF='СИСТЕМА';
+$$('.js-bot').forEach(a=>{a.href=BOT;a.target='_blank';a.rel='noopener'});
+$$('.js-me').forEach(a=>{a.href='https://t.me/'+ME+'?text='+encodeURIComponent(a.dataset.text||DEF);a.target='_blank';a.rel='noopener'});
 
-/* parachute */
-const svg=document.getElementById('chute'),cx=200,R=185,base=200,apex=40;let g='',lines='';
+const N=[
+ ['Персональное состояние','Ваша энергия, сон, фокус и время. Сколько часов в неделю уходит на операционку.','Собственник на пределе — первое ограничение бизнеса. Выше вашего ресурса бизнес не вырастет.'],
+ ['Культура и ценности','Ради чего работает команда, как принимаются решения, что считается нормой.','Без общих правил каждый тянет в свою сторону, а вы становитесь вечным арбитром.'],
+ ['Управление','Кто за что отвечает, как ставятся задачи и как проверяется результат.','Если всё решаете вы — бизнес стоит, пока вас нет.'],
+ ['Подрядчики','Поставщики, сервисы, фрилансеры: условия, сроки, зависимость от одного.','Здесь часто тихо утекают деньги: переплаты и срывы, которые никто не считает.'],
+ ['Маркетинг и продвижение','Кто ваш клиент, почему он покупает и где вас находит.','Без этого реклама стреляет вслепую, а продажи держатся на сарафане.'],
+ ['Реклама','Сколько стоит клиент и какие каналы окупаются.','Один неокупаемый канал может съедать всю прибыль, и это видно только в цифрах.'],
+ ['Продажи','Воронка, скрипты, конверсия, повторные покупки, кто закрывает сделки.','Часто деньги теряются не на входе, а на этапах, где клиент отваливается.'],
+ ['Кадры','Найм, обучение, мотивация. Кого не хватает и кто лишний.','Без системы найма вы снова и снова тушите кадровые пожары сами.'],
+ ['Продукт','Ассортимент и услуги: что тащит прибыль, а что живёт за её счёт.','Убрать лишнее иногда даёт больше, чем добавить новое.'],
+ ['Процессы и систематизация','Что записано и повторяемо, а что держится на конкретных людях.','Процессы — это то, что работает, когда вы в отпуске.'],
+ ['Оптимизация','Лишние расходы, потери и узкие места в операционке.','Самые быстрые деньги — те, которые вы перестаёте терять.'],
+ ['Инвестиции','Куда направлять деньги, сроки окупаемости, оборотные средства.','Рост без расчёта упирается в кассовый разрыв.'],
+ ['Технологии','Учёт, CRM, автоматизация и AI: что сэкономит часы команды.','Цифры, которые вы видите каждый понедельник, — основа любого решения.']
+];
+const nl=$('#nlist');
+N.forEach((n,i)=>{const d=document.createElement('div');d.className='nd';d.tabIndex=0;
+ d.innerHTML=`<div class="t"><i>${String(i+1).padStart(2,'0')}</i><b>${n[0]}</b><u>+</u></div><div class="b"><div><p><em>Что смотрим:</em> ${n[1]}</p><p><em>Зачем:</em> ${n[2]}</p></div></div>`;
+ d.onclick=()=>{const o=!d.classList.contains('open');$$('.nd').forEach(x=>x.classList.remove('open'));if(o)d.classList.add('open')};
+ d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();d.click()}};
+ nl.append(d)});
+const m=N.map(n=>`<span>${n[0]}</span>`).join('');$('#marq').innerHTML=m+m;
+
+const svg=$('#chute'),cx=200,R=185,base=200,apex=40;let g='',lines='';
 const bx=i=>cx-R+i*2*R/13,by=x=>base-26*Math.sin(Math.PI*(x-cx+R)/(2*R));
 for(let i=0;i<13;i++){const x0=bx(i),x1=bx(i+1),y0=by(x0),y1=by(x1),xm=(x0+x1)/2,ym=by(xm)+16;
- const c0=[x0+(x0-cx)*.32,apex+ (base-apex)*.35],c1=[x1+(x1-cx)*.32,apex+(base-apex)*.35];
- const fill=i%2?'#2ea8e6':'#ffffff';
- g+=`<g class="gore" data-i="${i}" tabindex="0" role="button" aria-label="${N[i][0]}"><path d="M${x0.toFixed(1)} ${y0.toFixed(1)} Q${c0[0].toFixed(1)} ${c0[1].toFixed(1)} ${cx} ${apex} Q${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)} Q${xm.toFixed(1)} ${ym.toFixed(1)} ${x0.toFixed(1)} ${y0.toFixed(1)}Z" fill="${fill}" stroke="#0b3a66" stroke-width="1.4" stroke-linejoin="round"/></g>`}
+ const c0=[x0+(x0-cx)*.32,apex+(base-apex)*.35],c1=[x1+(x1-cx)*.32,apex+(base-apex)*.35];
+ g+=`<g class="gore" data-i="${i}" tabindex="0" role="button" aria-label="${N[i][0]}"><path d="M${x0.toFixed(1)} ${y0.toFixed(1)} Q${c0[0].toFixed(1)} ${c0[1].toFixed(1)} ${cx} ${apex} Q${c1[0].toFixed(1)} ${c1[1].toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)} Q${xm.toFixed(1)} ${ym.toFixed(1)} ${x0.toFixed(1)} ${y0.toFixed(1)}Z" fill="${i%2?'#2ea8e6':'#ffffff'}" stroke="#0b3a66" stroke-width="1.4" stroke-linejoin="round"/></g>`}
 for(let i=0;i<=13;i++){const x=bx(i);lines+=`<line x1="${x.toFixed(1)}" y1="${by(x).toFixed(1)}" x2="200" y2="340" stroke="#bfe3f7" stroke-width="1" opacity=".55"/>`}
-svg.innerHTML=`<defs><radialGradient id="gl" cx="50%" cy="50%"><stop offset="0" stop-color="#7fd0f5" stop-opacity=".35"/><stop offset="1" stop-color="#7fd0f5" stop-opacity="0"/></radialGradient></defs><ellipse cx="200" cy="130" rx="210" ry="130" fill="url(#gl)"/>${lines}${g}
-<g transform="translate(200 340)"><circle r="11" fill="#f4b81c"/><rect x="-9" y="10" width="18" height="26" rx="6" fill="#2f9e52"/><rect x="-12" y="12" width="24" height="6" rx="3" fill="#0b3a66"/></g>`;
-const tip=document.getElementById('tip');
-function pick(i,scroll){document.querySelectorAll('.gore').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));tip.innerHTML=`<b>${i+1}. ${N[i][0]}</b>${N[i][1]}`}
-document.querySelectorAll('.gore').forEach(x=>{const i=+x.dataset.i;x.addEventListener('click',()=>pick(i));x.addEventListener('mouseenter',()=>pick(i));x.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(i)}})});
-/* auto tour */
-let k=0,tour=setInterval(()=>{pick(k%13);k++},2600);svg.addEventListener('pointerenter',()=>clearInterval(tour),{once:true});svg.addEventListener('click',()=>clearInterval(tour),{once:true});
+svg.innerHTML=`<defs><radialGradient id="gl" cx="50%" cy="50%"><stop offset="0" stop-color="#7fd0f5" stop-opacity=".35"/><stop offset="1" stop-color="#7fd0f5" stop-opacity="0"/></radialGradient></defs><ellipse cx="200" cy="130" rx="210" ry="130" fill="url(#gl)"/>${lines}${g}<g transform="translate(200 340)"><circle r="11" fill="#f4b81c"/><rect x="-9" y="10" width="18" height="26" rx="6" fill="#2f9e52"/><rect x="-12" y="12" width="24" height="6" rx="3" fill="#0b3a66"/></g>`;
+const tip=$('#tip');
+function pick(i){$$('.gore').forEach(x=>x.classList.toggle('on',+x.dataset.i===i));tip.innerHTML=`<b>${i+1}. ${N[i][0]}</b>${N[i][2]}`}
+let k=0,tour=setInterval(()=>{pick(k%13);k++},2600);const stop=()=>clearInterval(tour);
+$$('.gore').forEach(x=>{const i=+x.dataset.i;x.addEventListener('click',()=>{stop();pick(i)});x.addEventListener('mouseenter',()=>{stop();pick(i)});x.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();stop();pick(i)}})});
 
-/* counters */
+$$('.pc').forEach(p=>p.addEventListener('click',()=>p.classList.toggle('open')));
+
 const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
-function count(el){const t=+el.dataset.count,plus=el.hasAttribute('data-plus'),t0=performance.now();(function f(now){const k=Math.min(1,(now-t0)/1400),e=1-Math.pow(1-k,3);el.textContent=fmt(Math.round(t*e))+(plus&&k===1?'+':'');if(k<1)requestAnimationFrame(f)})(t0)}
-/* reveal */
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);if(e.target.dataset.count)count(e.target);io.unobserve(e.target)}}),{threshold:.15});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
-document.querySelectorAll('.hero .facts').forEach(el=>setTimeout(()=>el.querySelectorAll('[data-count]').forEach(count),400));
+function count(el){if(el.dataset.done)return;el.dataset.done=1;const t=+el.dataset.count,plus=el.hasAttribute('data-plus'),t0=performance.now();(function f(now){const q=Math.min(1,(now-t0)/1400),e=1-Math.pow(1-q,3);el.textContent=fmt(Math.round(t*e))+(plus&&q===1?'+':'');if(q<1)requestAnimationFrame(f)})(t0)}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-count]').forEach(count);io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+setTimeout(()=>$$('.hero [data-count]').forEach(count),300);
 
-/* header + float */
-const hdr=document.getElementById('hdr'),fl=document.getElementById('float');
-addEventListener('scroll',()=>{const y=scrollY;hdr.classList.toggle('solid',y>40);fl.classList.toggle('show',y>innerHeight*.8)},{passive:true});
+const hero=$('#top'),hin=$('#heroIn'),hdr=$('#hdr'),fl=$('#float'),links=$$('#nav a'),secs=links.map(a=>$(a.getAttribute('href')));
+function fitHero(){hero.style.top=Math.min(0,innerHeight-hero.offsetHeight)+'px'}
+fitHero();addEventListener('resize',fitHero);
+function onScroll(){const y=scrollY,h=hero.offsetHeight;
+ hdr.classList.toggle('solid',y>40);fl.classList.toggle('show',y>innerHeight*.6);
+ const p=Math.min(1,Math.max(0,(y-Math.max(0,h-innerHeight))/innerHeight));hin.style.opacity=1-p*.85;hin.style.transform=`scale(${1-p*.06}) translateY(${p*40}px)`;
+ let cur=-1;secs.forEach((s,i)=>{if(s&&s.getBoundingClientRect().top<160)cur=i});links.forEach((a,i)=>a.classList.toggle('on',i===cur));}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
 })();
 </script>
 </body>
