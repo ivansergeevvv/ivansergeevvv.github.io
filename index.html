@@ -81,7 +81,10 @@ nav a:hover,nav a.on{background:#fff;color:var(--deep);border-color:#fff}
 .scroll-hint::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:wheel 1.8s ease-in-out infinite}
 @keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(14px)}}
 @media(max-width:960px){.scroll-hint{display:none}}
-.sheet{position:relative;z-index:2;background:#fff;border-radius:34px 34px 0 0;margin-top:-40px;box-shadow:0 -24px 50px rgba(0,0,0,.28);overflow:hidden}
+.sheet{position:relative;z-index:2}
+.sheet>section{position:sticky;background:#fff;border-radius:34px 34px 0 0;margin-top:-34px;padding-top:calc(clamp(56px,8vw,96px) + 20px);box-shadow:0 -22px 46px rgba(4,20,39,.28);overflow:clip}
+.sheet>section::before{content:"";position:absolute;left:50%;top:12px;width:48px;height:5px;margin-left:-24px;border-radius:5px;background:rgba(127,160,190,.35)}
+.sheet>.marq,.sheet>footer{position:relative;z-index:99}
 .pains{background:var(--soft)}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:30px}
 .pain{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .3s var(--ease),box-shadow .3s}
@@ -291,7 +294,6 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;
 </section>
 
 <main class="sheet">
-<div class="stripes"></div>
 
 <section class="pains">
  <div class="wrap">
@@ -590,7 +592,9 @@ $$('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)
 setTimeout(()=>$$('.hero [data-count]').forEach(count),300);
 
 const hero=$('#top'),hin=$('#heroIn'),hdr=$('#hdr'),fl=$('#float'),links=$$('#nav a'),secs=links.map(a=>$(a.getAttribute('href')));
-function fitHero(){hero.style.top=Math.min(0,innerHeight-hero.offsetHeight)+'px'}
+const panels=$$('.sheet>section');
+function fitHero(){hero.style.top=Math.min(0,innerHeight-hero.offsetHeight)+'px';panels.forEach((p,i)=>{p.style.zIndex=i+1;p.style.top=Math.min(0,innerHeight-p.offsetHeight)+'px'})}
+addEventListener('load',fitHero);
 fitHero();addEventListener('resize',fitHero);
 function onScroll(){const y=scrollY,h=hero.offsetHeight;
  hdr.classList.toggle('solid',y>40);fl.classList.toggle('show',y>innerHeight*.6);
