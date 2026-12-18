@@ -125,7 +125,7 @@ nav a:hover,nav a.on{background:#fff;color:var(--deep);border-color:#fff}
 .nd.open .b{grid-template-rows:1fr}
 @media(hover:hover){.nd:hover{background:var(--soft)}.nd:hover .b{grid-template-rows:1fr}.nd:hover .t u{transform:rotate(45deg);background:var(--gold);border-color:var(--gold);color:var(--deep)}}
 
-.nodes-sec{padding-bottom:0!important}
+.sheet>section.nodes-sec{position:relative;padding-bottom:50px}
 .nh{font-size:clamp(36px,6.4vw,80px)!important;line-height:1!important;letter-spacing:-.02em}
 .rows{margin-top:40px;border-top:1.5px solid var(--ink)}
 .row{border-bottom:1.5px solid var(--ink);cursor:pointer;transition:background .5s var(--ease),color .4s;color:var(--ink);--c:var(--navy)}
@@ -137,7 +137,8 @@ nav a:hover,nav a.on{background:#fff;color:var(--deep);border-color:#fff}
 .row .rb{width:clamp(48px,6vw,76px);height:clamp(48px,6vw,76px);border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;position:relative;flex:none;transition:background .4s,color .4s,border-color .4s,transform .5s var(--ease)}
 .row .rb::before,.row .rb::after{content:"";position:absolute;width:34%;height:2px;background:currentColor;transition:transform .45s var(--ease)}
 .row .rb::after{transform:rotate(90deg)}
-.row .rbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.row .rbody{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s var(--ease)}
+@media(hover:hover){.row:hover .rbody{transition-delay:.15s}}
 .row .rbody>div{overflow:hidden}
 .row .rin{max-width:1180px;margin:0 auto;padding:0 20px 0 90px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
 .row .rq{font:400 clamp(20px,2.4vw,30px)/1.2 "Russo One";padding-bottom:34px}
@@ -500,8 +501,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;
   <h2 class="rv">Кейсы с цифрами</h2>
   <p class="lead rv">Кейс — только достигнутый результат. Разборы, которые ещё в работе, сюда не попадают.</p>
   <div class="cgrid">
-   <div class="case adv rv"><div class="tag">Эдвайзерство · логистика</div><div class="ab"><span data-count="12" data-plus>12+</span> → 5 ч</div><p>Алексей работал больше 12 часов в день. Наняли сотрудников и ассистента, выстроили делегирование — теперь около 5 часов.</p></div>
-   <div class="case adv rv"><div class="tag">Эдвайзерство · найм и делегирование</div><div class="ab">Заболел — <span>не упало</span></div><p>Михаил всё делал сам: заболел — заказы падали. Выстроили найм и постановку задач. В октябре заболел снова — выручка, заказы и прибыль не просели.</p></div>
+   <div class="case adv rv"><div class="tag">Сопровождение · логистика</div><div class="ab"><span data-count="12" data-plus>12+</span> → 5 ч</div><p>Алексей работал больше 12 часов в день. Наняли сотрудников и ассистента, выстроили делегирование — теперь около 5 часов.</p></div>
+   <div class="case adv rv"><div class="tag">Сопровождение · найм и делегирование</div><div class="ab">Заболел — <span>не упало</span></div><p>Михаил всё делал сам: заболел — заказы падали. Выстроили найм и постановку задач. В октябре заболел снова — выручка, заказы и прибыль не просели.</p></div>
    <div class="case rv"><div class="tag">Маркетплейсы · посуда</div><div class="ab">1,4 → <span>9 млн</span></div><p>Выручка: 1,4 млн за первые 2 недели, около 4 млн через 2 месяца, 9 млн в месяц через 7 месяцев после разбора.</p></div>
    <div class="case rv"><div class="tag">Маркетплейсы · своё производство</div><div class="ab">2 → <span>6 млн</span></div><p>Четыре года стояли на 2 млн в месяц. Убрали лишний ассортимент, переписали карточки, настроили рекламу на целевого покупателя.</p></div>
    <div class="case rv"><div class="tag">Маркетплейсы · сумки</div><div class="ab">1 → <span>3 млн</span></div><p>За 2 месяца. Остатков при прежних продажах хватило бы на годы — убрали слабые товары и переработали рекламу.</p></div>
@@ -535,7 +536,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;
   <div class="kick rv">Вопросы</div>
   <h2 class="rv">Частые вопросы</h2>
   <details class="rv"><summary>Чем вы отличаетесь от консультанта-теоретика?</summary><p>16 лет своего бизнеса: розница, сервис, свой бренд на маркетплейсах и ошибки, за которые заплатил своими деньгами. Я не продаю курс — я разбираю ваш бизнес и даю план под ваши цифры.</p></details>
-  <details class="rv"><summary>Что, если у меня не маркетплейсы?</summary><p>Метод про бизнес целиком: управление, команда, продажи, деньги. Кейсы эдвайзерства выше — логистика и найм, а не маркетплейсы. Я постоянно участвую в бизнес-мероприятиях и мастермайндах, в моём окружении много успешных предпринимателей из разных ниш, и мы делимся опытом. Это даёт большую насмотренность.</p></details>
+  <details class="rv"><summary>Что, если у меня не маркетплейсы?</summary><p>Метод про бизнес целиком: управление, команда, продажи, деньги. Кейсы сопровождения выше — логистика и найм, а не маркетплейсы. Я постоянно участвую в бизнес-мероприятиях и мастермайндах, в моём окружении много успешных предпринимателей из разных ниш, и мы делимся опытом. Это даёт большую насмотренность.</p></details>
   <details class="rv"><summary>Встречи онлайн или вживую?</summary><p>Встречи проходят онлайн, по видеосвязи — из любого города. Если удобнее встретиться лично и это по пути — договоримся.</p></details>
   <details class="rv"><summary>Мои цифры никуда не уйдут?</summary><p>Заключаем договор и NDA. Вашей информацией владеете только вы и я. Никакие цифры и данные не попадут к конкурентам или в публичный контент.</p></details>
   <details class="rv"><summary>Нет времени на ещё одну задачу.</summary><p>Поэтому шаги в карте не длиннее недели, а первыми идут важные и лёгкие. Часть работы можно делать с вашим управляющим.</p></details>
@@ -622,8 +623,9 @@ setTimeout(()=>$$('.hero [data-count]').forEach(count),300);
 
 const hero=$('#top'),hin=$('#heroIn'),hdr=$('#hdr'),fl=$('#float'),links=$$('#nav a'),secs=links.map(a=>$(a.getAttribute('href')));
 const panels=$$('.sheet>section');
-function fitHero(){hero.style.top=Math.min(0,innerHeight-hero.offsetHeight)+'px';panels.forEach((p,i)=>{p.style.zIndex=i+1;p.style.top=Math.min(0,innerHeight-p.offsetHeight)+'px'})}
+function fitHero(){hero.style.top=Math.min(0,innerHeight-hero.offsetHeight)+'px';panels.forEach((p,i)=>{p.style.zIndex=i+1;if(p.classList.contains('nodes-sec'))return;p.style.top=Math.min(0,innerHeight-p.offsetHeight)+'px'})}
 addEventListener('load',fitHero);
+if('ResizeObserver' in window){const ro=new ResizeObserver(()=>fitHero());ro.observe(hero);panels.forEach(p=>ro.observe(p))}
 fitHero();addEventListener('resize',fitHero);
 function onScroll(){const y=scrollY,h=hero.offsetHeight;
  hdr.classList.toggle('solid',y>40);fl.classList.toggle('show',y>innerHeight*.6);
