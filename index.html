@@ -221,6 +221,17 @@ nav a:hover,nav a.on{background:#fff;color:var(--deep);border-color:#fff}
 .pfin{margin-top:22px;border-radius:18px;padding:20px 24px;background:linear-gradient(90deg,rgba(244,184,28,.16),rgba(47,158,82,.16));border:1px solid rgba(244,184,28,.4);font-size:16px}
 .pfin b{color:var(--gold)}
 .cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:30px}
+
+.cgrid4{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+@media(max-width:1100px){.cgrid4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.cgrid4{grid-template-columns:1fr}}
+.who{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.ava{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font:400 16px "Russo One";color:#fff;background:linear-gradient(135deg,var(--sky),var(--navy));overflow:hidden;border:2px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.15)}
+.ava img{width:100%;height:100%;object-fit:cover}
+.ava.anon{background:linear-gradient(135deg,#9fb3c8,#52657c)}
+.who b{display:block;font-size:14px;line-height:1.2}
+.who small{display:block;font-size:12px;opacity:.75}
+.case.adv .who b{color:#fff}
 .case{border-radius:20px;padding:24px;background:var(--soft);border:1px solid var(--line);transition:transform .3s var(--ease),box-shadow .3s}
 .case:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(11,58,102,.12)}
 .case .tag{font:600 12px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--green)}
@@ -500,18 +511,22 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;
   <div class="kick rv">Результаты</div>
   <h2 class="rv">Кейсы с цифрами</h2>
   <p class="lead rv">Кейс — только достигнутый результат. Разборы, которые ещё в работе, сюда не попадают.</p>
-  <div class="cgrid">
-   <div class="case adv rv"><div class="tag">Сопровождение · логистика</div><div class="ab"><span data-count="12" data-plus>12+</span> → 5 ч</div><p>Алексей работал больше 12 часов в день. Наняли сотрудников и ассистента, выстроили делегирование — теперь около 5 часов.</p></div>
-   <div class="case adv rv"><div class="tag">Сопровождение · найм и делегирование</div><div class="ab">Заболел — <span>не упало</span></div><p>Михаил всё делал сам: заболел — заказы падали. Выстроили найм и постановку задач. В октябре заболел снова — выручка, заказы и прибыль не просели.</p></div>
-   <div class="case rv"><div class="tag">Маркетплейсы · посуда</div><div class="ab">1,4 → <span>9 млн</span></div><p>Выручка: 1,4 млн за первые 2 недели, около 4 млн через 2 месяца, 9 млн в месяц через 7 месяцев после разбора.</p></div>
-   <div class="case rv"><div class="tag">Маркетплейсы · своё производство</div><div class="ab">2 → <span>6 млн</span></div><p>Четыре года стояли на 2 млн в месяц. Убрали лишний ассортимент, переписали карточки, настроили рекламу на целевого покупателя.</p></div>
-   <div class="case rv"><div class="tag">Маркетплейсы · сумки</div><div class="ab">1 → <span>3 млн</span></div><p>За 2 месяца. Остатков при прежних продажах хватило бы на годы — убрали слабые товары и переработали рекламу.</p></div>
+  <div class="cgrid4">
+   <div class="case adv rv"><div class="who"><div class="ava">А</div><div><b>Алексей</b><small>логистика</small></div></div><div class="tag">Сопровождение</div><div class="ab"><span data-count="12" data-plus>12+</span> → 5 ч</div><p>Работал больше 12 часов в день. Наняли сотрудников и ассистента, выстроили делегирование — теперь около 5 часов.</p></div>
+   <div class="case adv rv"><div class="who"><div class="ava">М</div><div><b>Михаил</b><small>селлер, найм и делегирование</small></div></div><div class="tag">Сопровождение</div><div class="ab">Заболел — <span>не упало</span></div><p>Всё делал сам: заболел — заказы падали. Выстроили найм и постановку задач. В октябре заболел снова — выручка, заказы и прибыль не просели.</p></div>
+   <div class="case rv"><div class="who"><div class="ava anon">🍳</div><div><b>Клиент</b><small>маркетплейсы · посуда</small></div></div><div class="tag">Маркетплейсы</div><div class="ab">1,4 → <span>9 млн</span></div><p>Выручка: 1,4 млн за первые 2 недели, около 4 млн через 2 месяца, 9 млн в месяц через 7 месяцев после разбора.</p></div>
+   <div class="case rv"><div class="who"><div class="ava anon">🚗</div><div><b>Клиент</b><small>своё производство</small></div></div><div class="tag">Маркетплейсы</div><div class="ab">2 → <span>6 млн</span></div><p>Четыре года стояли на 2 млн в месяц. Убрали лишний ассортимент, переписали карточки, настроили рекламу на целевого покупателя.</p></div>
+   <div class="case rv"><div class="who"><div class="ava anon">👜</div><div><b>Клиент</b><small>маркетплейсы · сумки</small></div></div><div class="tag">Маркетплейсы</div><div class="ab">1 → <span>3 млн</span></div><p>За 2 месяца. Остатков при прежних продажах хватило бы на годы — убрали слабые товары и переработали рекламу.</p></div>
+   <div class="case rv"><div class="who"><div class="ava anon">👔</div><div><b>Клиент</b><small>маркетплейсы · рубашки</small></div></div><div class="tag">Маркетплейсы</div><div class="ab">1,7 → <span>30 млн</span></div><p>Крупный селлер рубашек: выручка выросла с 1,7 до 30 млн ₽.</p></div>
+   <div class="case rv"><div class="who"><div class="ava anon">👗</div><div><b>Ученица</b><small>наставничество, детские платья</small></div></div><div class="tag">Маркетплейсы</div><div class="ab">0 → <span>300 тыс</span></div><p>Заказов в день по детским платьям — за 2 месяца работы в наставничестве.</p></div>
+   <div class="case rv"><div class="who"><div class="ava anon">🪑</div><div><b>Клиент</b><small>мебельная фабрика</small></div></div><div class="tag">Маркетплейсы</div><div class="ab">Нашли <span>минус</span></div><p>Разобрали ассортимент фабрики по окупаемости рекламы: нашли товары, которые работали в минус, и точки роста.</p></div>
   </div>
   <div class="ch rv">Мои личные кейсы</div>
-  <div class="cgrid" style="margin-top:14px">
+  <div class="cgrid4" style="margin-top:14px">
    <div class="case me rv"><div class="tag">2013 · розница</div><div class="ab">×3 <span>за 3 месяца</span></div><p>Купил магазин косметики, который работал уже 2 года, и за первые 3 месяца утроил продажи.</p></div>
-   <div class="case me rv"><div class="tag">2023 · маркетплейсы</div><div class="ab">1,5 млн <span>за 1,5 месяца</span></div><p>Зашёл в совершенно новую нишу одежды через аналитику — и сделал 1,5 млн ₽ выручки в первые полтора месяца.</p></div>
    <div class="case me rv"><div class="tag">2022 · наставник</div><div class="ab">1 совет <span>окупил 1,5 млн</span></div><p>Заплатил за наставничество 1,5 млн ₽ — и одним советом окупил вложения: рекордная выручка с первого же месяца за все 12 лет бизнеса. Подробнее расскажу на встрече.</p></div>
+   <div class="case me rv"><div class="tag">2023 · маркетплейсы</div><div class="ab">1,5 млн <span>за 1,5 месяца</span></div><p>Зашёл в совершенно новую нишу одежды через аналитику — и сделал 1,5 млн ₽ выручки в первые полтора месяца.</p></div>
+   <div class="case me rv"><div class="tag">Свой бренд одежды</div><div class="ab">500 шт → <span>4,5 млн</span></div><p>От тестовой партии в 500 штук до брендированной партии 5000 штук и около 4,5 млн ₽ выручки в месяц на пике.</p></div>
   </div>
  </div>
 </section>
