@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Система 1.0 — 12-недельный спринт в фокус-группе предпринимателей</title>
+<meta name="description" content="Фокус-группа «Система 1.0» Ивана Сергеева: диагностика, дорожная карта, 8 еженедельных встреч и месяц поддержки. Старт в первую неделю после 12 января. Набор до 30 декабря.">
+<meta property="og:title" content="Система 1.0 — фокус-группа предпринимателей">
+<meta property="og:description" content="8 недель работы по дорожной карте + месяц поддержки. Набор до 30 декабря, мест мало.">
+<meta property="og:image" content="https://ivansergeevvv.github.io/img/ivan.jpg">
+<meta name="theme-color" content="#071f38">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#071f38;--navy:#0b3a66;--sky:#2ea8e6;--sky2:#7fd0f5;--green:#2f9e52;--gold:#f4b81c;--ink:#0a1622;--mut:#1f2d3d;--soft:#eef7fc;--line:#d6e7f2;--ease:cubic-bezier(.2,.8,.2,1)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font:16px/1.55 Inter,system-ui,sans-serif;color:var(--ink);background:var(--deep);overflow-x:hidden}
+h1,h2,h3{font-family:"Russo One",Inter,sans-serif;font-weight:400;line-height:1.1}
+h2{font-size:clamp(28px,4.4vw,44px);margin-bottom:14px}
+h3{font-size:19px;margin-bottom:6px}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+section{padding:clamp(56px,8vw,96px) 0;position:relative}
+.lead{font-size:18px;color:var(--mut);max-width:700px}
+.kick{display:inline-block;font:600 12px Inter;letter-spacing:.12em;text-transform:uppercase;color:var(--green);margin-bottom:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border-radius:14px;font-weight:700;font-size:16px;line-height:1.2;text-decoration:none;text-align:center;transition:transform .25s var(--ease),box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-3px)}
+.btn.main{background:var(--gold);color:var(--deep);box-shadow:0 10px 26px rgba(244,184,28,.35)}
+.btn.alt{background:rgba(255,255,255,.1);color:#fff;border:1.5px solid rgba(255,255,255,.45)}
+.btn svg{width:20px;height:20px;flex:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:background .3s,box-shadow .3s}
+header.solid{background:rgba(7,31,56,.94);backdrop-filter:blur(10px);box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:68px;color:#fff}
+.logo{display:flex;align-items:center;gap:10px}
+.logo b{font:400 17px "Russo One";display:block;line-height:1}
+.logo small{font-size:12px;color:var(--sky2)}
+.logo i{width:38px;height:38px;border-radius:50%;background:var(--sky);display:grid;place-items:center;flex:none}
+.hd nav{display:flex;gap:6px}
+.hd nav a{text-decoration:none;font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);white-space:nowrap;transition:.25s}
+.hd nav a:hover{background:#fff;color:var(--deep)}
+@media(max-width:760px){.hd nav a.opt{display:none}.hd nav a{padding:7px 11px;font-size:13px}}
+
+/* hero */
+.hero{position:sticky;top:0;z-index:0;min-height:100vh;min-height:100svh;padding:110px 0 80px;color:#fff;overflow:hidden;background:radial-gradient(1200px 600px at 80% 10%,#1b7cc0 0,transparent 60%),linear-gradient(180deg,#061a30,#0b3a66)}
+.hero .in{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:center;will-change:transform,opacity}
+@media(max-width:960px){.hero .in{grid-template-columns:1fr}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(244,184,28,.15);border:1px solid rgba(244,184,28,.5);color:var(--gold);border-radius:999px;padding:7px 14px;font-weight:700;font-size:13px;margin-bottom:16px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.25}}
+.hero h1{font-size:clamp(52px,8vw,96px);letter-spacing:-.02em}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .sub{font:400 clamp(18px,2.2vw,24px)/1.25 "Russo One";color:var(--sky2);margin:10px 0 18px}
+.hero p.d{font-size:17px;color:#cfe6f7;max-width:540px;margin-bottom:22px}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px}
+.meta span{font-size:14px;font-weight:600;padding:8px 14px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+.ctabox{display:grid;gap:14px;max-width:520px}
+.timer{display:flex;gap:8px;align-items:stretch}
+.timer div{flex:1;text-align:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:8px 4px}
+.timer b{display:block;font:400 28px/1 "Russo One";color:#fff}
+.timer small{font-size:11px;color:#9fc8e6;text-transform:uppercase;letter-spacing:.06em}
+.tl{font-size:13px;color:#9fc8e6}
+.seats{display:flex;align-items:center;gap:10px;font-weight:700;font-size:15px}
+.seats .dots{display:flex;gap:6px}
+.seats .dots i{width:16px;height:16px;border-radius:50%;border:2px solid var(--gold)}
+.seats .dots i.taken{background:var(--gold)}
+.seats em{font-style:normal;color:var(--gold)}
+
+/* roadmap animation */
+.rm{background:rgba(7,31,56,.7);border:1px solid rgba(127,208,245,.3);border-radius:24px;padding:20px;backdrop-filter:blur(6px);box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.rm-h{display:flex;justify-content:space-between;align-items:center;font-size:12px;color:#9fc8e6;margin-bottom:14px}
+.rm-h b{font:400 14px "Russo One";color:#fff}
+.track{display:flex;align-items:center;gap:0;margin-bottom:18px}
+.pt{flex:none;width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font:400 14px "Russo One";border:2px solid rgba(255,255,255,.35);color:#fff;transition:.4s}
+.pt.a{background:#7a2b2b;border-color:#c45b5b}
+.pt.b{background:transparent}
+.pt.b.on{background:var(--green);border-color:var(--green);box-shadow:0 0 0 6px rgba(47,158,82,.25)}
+.seg{flex:1;height:4px;background:rgba(255,255,255,.15);position:relative;display:flex;justify-content:space-around;align-items:center}
+.seg .fill{position:absolute;left:0;top:0;bottom:0;width:0;background:linear-gradient(90deg,var(--sky),var(--green));transition:width .6s var(--ease)}
+.seg .wk{position:relative;z-index:1;width:22px;height:22px;border-radius:50%;background:var(--deep);border:2px solid rgba(255,255,255,.35);font:400 10px/18px "Russo One";text-align:center;color:#9fc8e6;transition:.35s}
+.seg .wk.done{background:var(--green);border-color:var(--green);color:#fff}
+.seg .wk.cur{background:var(--gold);border-color:var(--gold);color:var(--deep);transform:scale(1.25)}
+.wcard{position:relative;min-height:216px;overflow:hidden}
+.wc{position:absolute;inset:0;transition:transform .55s var(--ease),opacity .55s}
+.wc.out{transform:translateX(-30px);opacity:0}
+.wc.pre{transform:translateX(30px);opacity:0}
+.wc .wt{font:400 20px "Russo One";margin-bottom:12px}
+.wc .wt small{font:600 12px Inter;color:var(--gold);display:block;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.task{display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.06);margin-bottom:8px;font-size:15px;opacity:0;transform:translateY(10px);transition:opacity .4s,transform .4s,background .3s}
+.task.show{opacity:1;transform:none}
+.task .ck{flex:none;width:22px;height:22px;border-radius:50%;border:2px solid rgba(255,255,255,.5);display:grid;place-items:center;transition:.3s}
+.task.done{background:rgba(47,158,82,.18)}
+.task.done .ck{background:var(--green);border-color:var(--green);transform:scale(1.1)}
+.task.done .ck::after{content:"";width:9px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.task.done span{color:#d7f0de}
+.final-b{position:absolute;inset:0;display:grid;place-items:center;text-align:center;opacity:0;transition:opacity .5s}
+.final-b.on{opacity:1}
+.final-b b{font:400 22px "Russo One";color:#fff;display:block}
+.final-b span{color:var(--sky2)}
+.rm-f{font-size:12px;color:#7fa9c7;margin-top:6px}
+.ab{display:flex;justify-content:space-between;font-size:12px;color:#9fc8e6;margin-top:-10px;margin-bottom:14px}
+
+/* sheets */
+.sheet{position:relative;z-index:2}
+.sheet>section{position:sticky;background:var(--bg,#fff);border-radius:34px 34px 0 0;margin-top:-34px;padding-top:calc(clamp(56px,8vw,96px) + 20px);box-shadow:0 -22px 46px rgba(4,20,39,.28);overflow:clip}
+.sheet>section::before{content:"";position:absolute;left:50%;top:12px;width:48px;height:5px;margin-left:-24px;border-radius:5px;background:rgba(127,160,190,.35)}
+.soft{--bg:var(--soft)}
+.dark{--bg:var(--deep);color:#fff}
+.dark .lead{color:#c5def0}
+
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.box{border-radius:22px;padding:24px;background:#fff;border:1px solid var(--line)}
+.box h3{margin-bottom:12px}
+.ok,.no{list-style:none;display:grid;gap:11px}
+.ok li,.no li{padding-left:32px;position:relative;font-size:16px}
+.ok li::before{content:"";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--green)}
+.ok li::after{content:"";position:absolute;left:7px;top:7px;width:8px;height:5px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg)}
+.no li::before{content:"×";position:absolute;left:0;top:0;width:22px;height:22px;border-radius:50%;background:#e9eef3;color:#8a98a8;font:700 15px/22px Inter;text-align:center}
+
+.fgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+@media(max-width:960px){.fgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.fgrid{grid-template-columns:1fr}}
+.fc{border-radius:20px;padding:22px;background:rgba(255,255,255,.05);border:1px solid rgba(127,208,245,.22);transition:transform .3s var(--ease),background .3s}
+.fc:hover{transform:translateY(-4px);background:rgba(255,255,255,.09)}
+.fc .n{font:400 13px "Russo One";color:var(--gold);margin-bottom:8px}
+.fc p{color:#c5def0;font-size:15px}
+.fc.bonus{border-color:rgba(244,184,28,.6);background:rgba(244,184,28,.08)}
+.fc.bonus .n{color:var(--gold)}
+.weeks{display:grid;grid-template-columns:2fr 1fr;gap:10px;margin-top:22px}
+.weeks div{border-radius:16px;padding:16px 18px;font-size:15px}
+.weeks .w8{background:linear-gradient(90deg,var(--sky),var(--navy));color:#fff}
+.weeks .w4{background:rgba(244,184,28,.18);border:1px dashed var(--gold);color:#fff}
+.weeks b{font:400 18px "Russo One";display:block}
+@media(max-width:560px){.weeks{grid-template-columns:1fr}}
+
+.res{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+@media(max-width:960px){.res{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.res{grid-template-columns:1fr}}
+.rc{border-radius:20px;padding:22px;background:var(--soft);border:1px solid var(--line)}
+.rc .ic{width:44px;height:44px;border-radius:12px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:400 18px "Russo One";margin-bottom:12px}
+.rc p{color:var(--mut);font-size:15px}
+.nda{margin-top:20px;display:flex;gap:14px;align-items:center;padding:16px 20px;border-radius:16px;background:#fff;border:1px dashed var(--sky)}
+.nda b{color:var(--navy)}
+
+.lead-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:32px;align-items:center}
+@media(max-width:860px){.lead-grid{grid-template-columns:1fr}}
+.photo{border-radius:24px;overflow:hidden;aspect-ratio:3/4;max-width:360px;box-shadow:0 20px 44px rgba(0,0,0,.2)}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:18px 0}
+@media(max-width:560px){.facts{grid-template-columns:1fr 1fr}}
+.facts div{border-left:3px solid var(--green);padding:2px 0 2px 10px;font-size:13px;color:var(--mut)}
+.facts b{display:block;font:400 24px "Russo One";color:var(--navy)}
+.cases{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+@media(max-width:960px){.cases{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.cases{grid-template-columns:1fr}}
+.cs{border-radius:18px;padding:18px;background:var(--soft);border:1px solid var(--line)}
+.who{display:flex;align-items:center;gap:10px;margin-bottom:10px}
+.ava{flex:none;width:42px;height:42px;border-radius:50%;overflow:hidden;display:grid;place-items:center;font:400 16px "Russo One";color:#fff;background:linear-gradient(135deg,var(--sky),var(--navy))}
+.ava img{width:100%;height:100%;object-fit:cover}
+.who b{display:block;font-size:14px}.who small{font-size:12px;color:var(--mut)}
+.cs .big{font:400 24px/1.1 "Russo One";color:var(--navy);margin-bottom:6px}
+.cs .big span{color:#c99300}
+.cs p{font-size:14px;color:var(--mut)}
+.more{margin-top:18px;display:flex;flex-wrap:wrap;gap:10px}
+.btn.line{background:#fff;color:var(--navy);border:1.5px solid var(--navy);min-height:48px}
+
+/* faq */
+.faq details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq summary{cursor:pointer;font-weight:700;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font:400 24px/1 "Russo One";color:var(--sky);transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{color:var(--mut);margin-top:10px;max-width:780px}
+
+/* final */
+.sheet>section.final{background:linear-gradient(180deg,#1b7cc0,#0b3a66 60%,#061a30);color:#fff;text-align:center}
+.final h2{font-size:clamp(32px,5vw,54px)}
+.final p{color:#cfe6f7;font-size:18px;max-width:640px;margin:0 auto 22px}
+.final .ctabox{margin:0 auto}
+.final .seats{justify-content:center}
+
+/* task runner strip */
+.strip{position:relative;z-index:99;background:var(--deep);border-top:2px solid var(--sky);border-bottom:2px solid var(--sky);overflow:hidden;height:70px}
+.lane{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:28px;padding:0 20px;white-space:nowrap;width:max-content}
+.lane .it{display:flex;align-items:center;gap:8px;font:400 15px "Russo One";color:#fff}
+.lane .it i{width:20px;height:20px;border-radius:50%;border:2.5px solid var(--gold);display:grid;place-items:center;transition:.25s;flex:none}
+.lane .it.done i{background:var(--green);border-color:var(--green);transform:scale(1.15)}
+.lane .it.done i::after{content:"";width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.lane .it.done{color:#9fd8b0}
+.runner{position:absolute;top:50%;width:44px;height:44px;margin-top:-22px;z-index:2;pointer-events:none;filter:drop-shadow(0 0 8px rgba(244,184,28,.6))}
+.runner .mouth{animation:chomp .28s linear infinite alternate;transform-origin:22px 22px}
+@keyframes chomp{from{d:path('M22 22 L44 8 L44 36 Z')}to{d:path('M22 22 L44 21 L44 23 Z')}}
+footer{position:relative;z-index:99;background:#041427;color:#8fb3cf;font-size:14px;padding:26px 0 96px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center}
+footer a{color:#cfe6f7}
+
+.float{position:fixed;right:16px;bottom:16px;z-index:120;width:62px;height:62px;border-radius:50%;background:var(--sky);display:grid;place-items:center;box-shadow:0 10px 26px rgba(46,168,230,.5);transform:scale(0);transition:transform .35s var(--ease)}
+.float.show{transform:scale(1)}
+.float svg{width:28px;height:28px}
+.float::before{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--sky);animation:ping 2.4s ease-out infinite}
+@keyframes ping{from{transform:scale(.9);opacity:.8}to{transform:scale(1.4);opacity:0}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header id="hdr"><div class="wrap hd">
+ <div class="logo"><i><svg viewBox="0 0 24 24" width="22" height="22"><path d="M2 11a10 9 0 0 1 20 0z" fill="#fff"/><path d="M2 11l10 10M22 11 12 21M8 11l4 10M16 11l-4 10" stroke="#fff" stroke-width="1.2" fill="none"/></svg></i><span><b>Система 1.0</b><small>Иван Сергеев</small></span></div>
+ <nav><a class="opt" href="#how">Как устроено</a><a href="../#about" target="_blank" rel="noopener">Обо мне ↗</a></nav>
+</div></header>
+
+<section class="hero" id="top">
+ <div class="wrap in" id="heroIn">
+  <div>
+   <div class="badge" id="stBadge"><i></i><span>Набор открыт до 30 декабря</span></div>
+   <h1>Система <em>1.0</em></h1>
+   <div class="sub">12-недельный спринт в фокус-группе предпринимателей</div>
+   <p class="d">Разбираем ваш бизнес, строим дорожную карту и каждую неделю двигаемся по ней вместе. Чтобы бизнес перестал держаться только на вас.</p>
+   <div class="meta"><span>Старт — первая неделя после 12 января</span><span>8 встреч + месяц поддержки</span><span>4–5 человек в группе</span></div>
+   <div class="ctabox">
+    <div class="seats"><div class="dots" id="dots1"></div><span>Осталось <em class="sl">4</em> места из <span class="st">5</span></span></div>
+    <div><div class="timer" id="t1"></div><div class="tl" id="tl1">до закрытия набора и спецусловий</div></div>
+    <a class="btn main js-go" href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></svg><span class="go-t">Записаться на бесплатную диагностику</span></a>
+   </div>
+  </div>
+  <div class="rm" aria-label="Пример дорожной карты: задачи по неделям закрываются одна за другой">
+   <div class="rm-h"><b>Дорожная карта</b><span id="rmw">неделя 1 из 8</span></div>
+   <div class="track"><div class="pt a">А</div><div class="seg"><div class="fill" id="fill"></div><div id="wks" style="display:contents"></div></div><div class="pt b" id="ptb">Б</div></div>
+   <div class="ab"><span>всё держится на вас</span><span>бизнес работает по системе</span></div>
+   <div class="wcard" id="wcard"><div class="final-b" id="finB"><div><b>Точка Б ✓</b><span>карта выполнена, команда работает по системе</span></div></div></div>
+   <div class="rm-f">Пример. У каждого участника своя карта — по итогам диагностики.</div>
+  </div>
+ </div>
+</section>
+
+<main class="sheet">
+
+<section class="soft" id="for">
+ <div class="wrap">
+  <div class="kick rv">Для кого</div>
+  <h2 class="rv">Фокус-группа для тех, у кого уже есть бизнес</h2>
+  <p class="lead rv">Есть команда и продажи, но рост упёрся: не хватает заявок, людей, понимания цифр или просто всё держится на вас.</p>
+  <div class="two">
+   <div class="box rv"><h3>Подойдёт, если</h3><ul class="ok"><li>У вас действующий бизнес с командой и продажами</li><li>Хотите расти быстрее, но непонятно, за счёт чего</li><li>Готовы внедрять сами или силами команды</li><li>Готовы раз в неделю показывать, что сделано</li></ul></div>
+   <div class="box rv"><h3>Не подойдёт, если</h3><ul class="no"><li>Ждёте, что всё сделают за вас</li><li>Бизнеса, команды и продаж пока нет</li><li>Не готовы слышать правду о своих цифрах</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section class="dark" id="how">
+ <div class="wrap">
+  <div class="kick rv" style="color:var(--gold)">Как устроено</div>
+  <h2 class="rv">Не курс и не лекции. Работа по вашей карте</h2>
+  <div class="fgrid">
+   <div class="fc rv"><div class="n">01 · Старт</div><h3>Диагностика каждого</h3><p>Разбираем ваш бизнес по 13 ключевым узлам и находим главное, что держит рост.</p></div>
+   <div class="fc rv"><div class="n">02 · Карта</div><h3>Дорожная карта</h3><p>Пошаговый план на 8 недель: задача, ответственный, срок. У каждого своя.</p></div>
+   <div class="fc rv"><div class="n">03 · Каждую неделю</div><h3>Встреча группы</h3><p>Онлайн, от 2 часов. Каждому участнику — разбор его задач: что сделано, что мешает, что дальше.</p></div>
+   <div class="fc rv"><div class="n">04 · Между встречами</div><h3>Чат и личный контроль</h3><p>Общий чат группы и личная связь со мной, чтобы задачи не повисали.</p></div>
+   <div class="fc rv"><div class="n">05 · Голова</div><h3>Мышление</h3><p>Без него любая система разваливается через месяц. Работаем и с этим.</p></div>
+   <div class="fc rv"><div class="n">06 · Гости</div><h3>Секретные эксперты</h3><p>Спикеры конференций, авторы книг, практики — под запросы группы.</p></div>
+  </div>
+  <div class="fgrid" style="grid-template-columns:1fr;margin-top:14px"><div class="fc bonus rv"><div class="n">Бонус</div><h3>Живые встречи</h3><p>Для тех, кто в Тольятти и рядом: несколько живых встреч с разборами за спринт — в офисе, коворкинге или за столом в кафе.</p></div></div>
+  <div class="weeks rv"><div class="w8"><b>8 недель</b>плотной работы: 8 встреч группы по дорожной карте</div><div class="w4"><b>+ месяц</b>поддержки в чате в подарок</div></div>
+ </div>
+</section>
+
+<section id="res">
+ <div class="wrap">
+  <div class="kick rv">Результат</div>
+  <h2 class="rv">Что будет у вас к концу спринта</h2>
+  <div class="res">
+   <div class="rc rv"><div class="ic">1</div><h3>Карта и цифры</h3><p>Понимаете, где бизнес теряет деньги, и видите ключевые цифры каждую неделю.</p></div>
+   <div class="rc rv"><div class="ic">2</div><h3>Команда без вас</h3><p>Задачи, которые держались на вас, переданы людям — с понятным контролем.</p></div>
+   <div class="rc rv"><div class="ic">3</div><h3>Время</h3><p>Меньше пожаров, больше часов на стратегию, семью и себя.</p></div>
+   <div class="rc rv"><div class="ic">4</div><h3>Окружение</h3><p>Группа предпринимателей, которые двигаются рядом и делятся решениями.</p></div>
+  </div>
+  <div class="nda rv"><b>Договор и NDA.</b><span>Ваши цифры и коммерческая тайна остаются у вас. Личные разборы воронки и финансов — один на один.</span></div>
+ </div>
+</section>
+
+<section class="soft" id="me">
+ <div class="wrap lead-grid">
+  <div class="photo rv"><img src="../img/ivan.jpg" alt="Иван Сергеев"></div>
+  <div>
+   <div class="kick rv">Кто ведёт</div>
+   <h2 class="rv">Иван Сергеев</h2>
+   <p class="lead rv">Служил в спецназе ВДВ. Предприниматель с 2010 года: открывал, растил, закрывал и продавал бизнесы. Прошёл кризисы 2014, 2020 и 2022 годов. Наставник 10 потоков бизнес-клуба «Терра».</p>
+   <div class="facts rv"><div><b>16</b>лет в предпринимательстве</div><div><b>89</b>прыжков с парашютом</div><div><b>10</b>потоков наставничества</div><div><b>1000+</b>предпринимателей в сообществе</div></div>
+  </div>
+ </div>
+ <div class="wrap">
+  <div class="cases">
+   <div class="cs rv"><div class="who"><div class="ava"><img src="../img/ava-butolin.jpg" alt=""></div><div><b>Дмитрий</b><small>сковородки, маркетплейсы</small></div></div><div class="big">250 тыс → <span>~10 млн</span></div><p>заказов в месяц. Через 2 месяца — 2,2 млн в месяц, через полтора года — ~10 млн.</p></div>
+   <div class="cs rv"><div class="who"><div class="ava"><img src="../img/ava-zhilin.jpg" alt=""></div><div><b>Антон</b><small>производство авточехлов</small></div></div><div class="big">+63% <span>за месяц</span></div><p>заказов после месяца еженедельных встреч — до ~3,3 млн ₽ в месяц.</p></div>
+   <div class="cs rv"><div class="who"><div class="ava">А</div><div><b>Алексей</b><small>логистика</small></div></div><div class="big">12+ → <span>5 ч</span></div><p>в день в операционке: наняли сотрудников и ассистента, выстроили делегирование.</p></div>
+   <div class="cs rv"><div class="who"><div class="ava">Е</div><div><b>Екатерина</b><small>детские платья</small></div></div><div class="big">×5 <span>за 2 месяца</span></div><p>в доходе при цели ×2. Лучшая ученица потока.</p></div>
+  </div>
+  <div class="more rv"><a class="btn line" href="../#cases" target="_blank" rel="noopener">Все кейсы ↗</a><a class="btn line" href="../#about" target="_blank" rel="noopener">Подробнее обо мне ↗</a><a class="btn line" href="https://t.me/sergeev_feedback" target="_blank" rel="noopener">Отзывы ↗</a></div>
+ </div>
+</section>
+
+<section class="faq" id="faq">
+ <div class="wrap" style="max-width:880px">
+  <div class="kick rv">Вопросы</div>
+  <h2 class="rv">Частые вопросы</h2>
+  <details class="rv"><summary>Сколько стоит участие?</summary><p>Условия называю на бесплатной диагностике: сначала смотрим, подходит ли вам группа. Для тех, кто приходит до 30 декабря включительно, действуют специальные условия.</p></details>
+  <details class="rv"><summary>Как попасть в группу?</summary><p>Через бесплатную диагностику: 30–40 минут один на один, смотрим ваши цифры и находим, где утекают деньги и время. По итогам вместе решаем, нужна ли вам группа.</p></details>
+  <details class="rv"><summary>Почему группа, а не один на один?</summary><p>В группе 4–5 предпринимателей. На каждой встрече у каждого свой разбор, и вы видите решения других — это экономит месяцы. Личная связь со мной в чате остаётся.</p></details>
+  <details class="rv"><summary>Мои цифры увидят другие участники?</summary><p>Работаем по договору и NDA. Чувствительные цифры разбираем один на один, в группе — только то, чем вы готовы поделиться.</p></details>
+  <details class="rv"><summary>Я не в Тольятти. Это для меня?</summary><p>Да. Все встречи группы проходят онлайн. Живые встречи — бонус для тех, кто рядом.</p></details>
+  <details class="rv"><summary>Сколько времени это займёт?</summary><p>Встреча группы раз в неделю, от 2 часов. Между встречами — задачи по вашей карте, которые вы и так должны делать в бизнесе.</p></details>
+ </div>
+</section>
+
+<section class="final" id="go">
+ <div class="wrap">
+  <h2 class="rv" id="finH">Места ограничены</h2>
+  <p class="rv" id="finP">Запишитесь на бесплатную диагностику. Посмотрим ваши цифры, найдём, где утекают деньги, и решим, подходит ли вам «Система 1.0».</p>
+  <div class="ctabox">
+   <div class="seats"><div class="dots" id="dots2"></div><span>Осталось <em class="sl">4</em> места из <span class="st">5</span></span></div>
+   <div class="timer" id="t2"></div>
+   <a class="btn main js-go" href="#"><span class="go-t">Записаться на бесплатную диагностику</span></a>
+  </div>
+ </div>
+</section>
+
+<div class="strip" aria-hidden="true"><div class="lane" id="lane"></div><svg class="runner" id="runner" viewBox="0 0 44 44"><circle cx="22" cy="22" r="21" fill="#f4b81c"/><path class="mouth" d="M22 22 L44 8 L44 36 Z" fill="#071f38"/><circle cx="24" cy="11" r="3" fill="#071f38"/></svg></div>
+<footer><div class="wrap"><span>© 2026 Иван Сергеев · «Система 1.0»</span><span><a href="../" target="_blank" rel="noopener">Основной сайт ↗</a> · <a href="https://t.me/ivansergeevlife" target="_blank" rel="noopener">Telegram-канал</a></span></div></footer>
+</main>
+
+<a class="float js-go" id="float" href="#" aria-label="Записаться в Telegram"><svg viewBox="0 0 24 24" fill="#fff"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></svg></a>
+
+<script>
+(()=>{
+/* ===== НАСТРОЙКИ: меняем здесь ===== */
+const SEATS_TOTAL=5, SEATS_LEFT=4;
+const DEADLINE=new Date('2026-12-31T00:00:00+04:00'); // 00:00 31 декабря по Самаре = конец 30 декабря
+const TG='ivan_sergeev_biz';
+const MSG_OPEN='СИСТЕМА. Хочу на бесплатную диагностику и в «Систему 1.0»';
+const MSG_WAIT='СИСТЕМА. Хочу в лист ожидания второго потока «Системы 1.0»';
+/* =================================== */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const closed=()=>Date.now()>=DEADLINE.getTime()||SEATS_LEFT<=0;
+function links(){const m=closed()?MSG_WAIT:MSG_OPEN;$$('.js-go').forEach(a=>{a.href='https://t.me/'+TG+'?text='+encodeURIComponent(m);a.target='_blank';a.rel='noopener'});
+ if(closed()){$$('.go-t').forEach(e=>e.textContent='В лист ожидания второго потока');$('#stBadge span').textContent='Набор в первый поток закрыт';$('#finH').textContent='Набор закрыт';$('#finP').textContent='Первый поток собран. Запишитесь в лист ожидания — напишу первым, когда откроем второй.';$$('.timer,.tl').forEach(e=>e.style.display='none')}}
+const word=n=>n%10==1&&n%100!=11?'место':(n%10>=2&&n%10<=4&&(n%100<10||n%100>=20)?'места':'мест');
+$$('.sl').forEach(e=>e.textContent=SEATS_LEFT);$$('.st').forEach(e=>e.textContent=SEATS_TOTAL);
+$$('.seats>span').forEach(s=>s.innerHTML=`Осталось <em>${SEATS_LEFT}</em> ${word(SEATS_LEFT)} из ${SEATS_TOTAL}`);
+['#dots1','#dots2'].forEach(id=>{const d=$(id);for(let i=0;i<SEATS_TOTAL;i++){const x=document.createElement('i');if(i<SEATS_TOTAL-SEATS_LEFT)x.className='taken';d.append(x)}});
+/* timer */
+const tEls=[$('#t1'),$('#t2')];tEls.forEach(t=>t.innerHTML=['дней','часов','минут','секунд'].map(l=>`<div><b>00</b><small>${l}</small></div>`).join(''));
+const p2=n=>String(n).padStart(2,'0');
+function tick(){let s=Math.max(0,Math.floor((DEADLINE-Date.now())/1000));const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];tEls.forEach(t=>t.querySelectorAll('b').forEach((b,i)=>b.textContent=p2(v[i])));if(s===0)links()}
+links();tick();setInterval(tick,1000);
+
+/* roadmap animation */
+const W=[
+ ['Диагностика',['Разбор по 13 узлам','Главное ограничение роста','Дорожная карта на 8 недель']],
+ ['Цифры',['Ключевые цифры на одном экране','Где утекают деньги','Быстрая победа недели']],
+ ['Деньги',['Маржа по направлениям','Убрать то, что в минус','План-факт каждую неделю']],
+ ['Команда',['Кто за что отвечает','Список задач на передачу','Найм ассистента']],
+ ['Делегирование',['Постановка задач по шаблону','Контрольные точки','Отчёты без напоминаний']],
+ ['Продажи',['Где теряем клиентов','Скрипт и воронка','Канал, который окупается']],
+ ['Процессы',['Регламенты ключевых задач','Адаптация новичков','Неделя без собственника']],
+ ['Рост',['Точки роста из карты','План на следующий квартал','Итог: было → стало']]
+];
+const wks=$('#wks'),fill=$('#fill'),wcard=$('#wcard'),finB=$('#finB'),ptb=$('#ptb'),rmw=$('#rmw');
+W.forEach((w,i)=>{const d=document.createElement('div');d.className='wk';d.textContent=i+1;wks.append(d)});
+const nodes=$$('.wk');const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let cur=null;
+async function run(){
+ while(true){
+  nodes.forEach(n=>n.className='wk');fill.style.width='0';ptb.classList.remove('on');finB.classList.remove('on');
+  for(let i=0;i<W.length;i++){
+   nodes.forEach((n,j)=>n.className='wk'+(j<i?' done':j===i?' cur':''));
+   rmw.textContent=`неделя ${i+1} из 8`;
+   const c=document.createElement('div');c.className='wc pre';
+   c.innerHTML=`<div class="wt"><small>Неделя ${i+1}</small>${W[i][0]}</div>`+W[i][1].map(t=>`<div class="task"><div class="ck"></div><span>${t}</span></div>`).join('');
+   wcard.append(c);await sleep(30);c.classList.remove('pre');
+   if(cur){const o=cur;o.classList.add('out');setTimeout(()=>o.remove(),600)}cur=c;
+   const ts=[...c.querySelectorAll('.task')];
+   for(const t of ts){await sleep(260);t.classList.add('show')}
+   for(const t of ts){await sleep(520);t.classList.add('done')}
+   fill.style.width=((i+1)/W.length*100)+'%';
+   await sleep(700);
+  }
+  nodes.forEach(n=>n.className='wk done');
+  if(cur){cur.classList.add('out');const o=cur;setTimeout(()=>o.remove(),600);cur=null}
+  ptb.classList.add('on');rmw.textContent='точка Б';finB.classList.add('on');
+  await sleep(3200);
+ }
+}
+run();
+
+/* task strip with parachute runner */
+const tasks=['Диагностика','Цифры на одном экране','Минусовые позиции','План-факт','Найм ассистента','Делегирование','Контрольные точки','Скрипт продаж','Регламенты','Неделя без вас','Точки роста','План на квартал'];
+const lane=$('#lane');lane.innerHTML=[...tasks,...tasks].map(t=>`<div class="it"><i></i>${t}</div>`).join('');
+const items=[...lane.children],runner=$('#runner'),strip=$('.strip');
+let x=-60,last=performance.now();
+function step(now){const dt=Math.min(50,now-last);last=now;const w=strip.clientWidth;x+=dt*.09;
+ if(x>w+40){x=-60;items.forEach(e=>e.classList.remove('done'))}
+ runner.style.left=x+'px';
+ const sx=strip.getBoundingClientRect().left;
+ items.forEach(e=>{const r=e.getBoundingClientRect();if(r.left-sx+10<x+20)e.classList.add('done')});
+ requestAnimationFrame(step)}
+requestAnimationFrame(step);
+
+/* reveal */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*70+'ms';io.observe(el)});
+
+/* stacking + header */
+const hero=$('#top'),hin=$('#heroIn'),hdr=$('#hdr'),fl=$('#float'),panels=$$('.sheet>section');
+function fit(){hero.style.top=Math.min(0,innerHeight-hero.offsetHeight)+'px';panels.forEach((p,i)=>{p.style.zIndex=i+1;p.style.top=Math.min(0,innerHeight-p.offsetHeight)+'px'})}
+fit();addEventListener('resize',fit);addEventListener('load',fit);
+if('ResizeObserver' in window){const ro=new ResizeObserver(fit);ro.observe(hero);panels.forEach(p=>ro.observe(p))}
+function onScroll(){const y=scrollY,h=hero.offsetHeight;hdr.classList.toggle('solid',y>40);fl.classList.toggle('show',y>innerHeight*.6);
+ const p=Math.min(1,Math.max(0,(y-Math.max(0,h-innerHeight))/innerHeight));hin.style.opacity=1-p*.85;hin.style.transform=`scale(${1-p*.06}) translateY(${p*40}px)`}
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+})();
+</script>
+</body>
+</html>
