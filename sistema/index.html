@@ -507,8 +507,6 @@ const p2=n=>String(n).padStart(2,'0');
 function tick(){const s=Math.max(0,Math.floor((DEADLINE-Date.now())/1000));const v=[Math.floor(s/86400),Math.floor(s%86400/3600),Math.floor(s%3600/60),s%60];tEls.forEach(t=>t.querySelectorAll('b').forEach((b,i)=>b.textContent=p2(v[i])));if(s===0)links()}
 links();tick();setInterval(tick,1000);
 
-/* pause loops while off-screen */
-function watch(el){const st={on:false};new IntersectionObserver(e=>{st.on=e[0].isIntersecting}).observe(el);return st}
 
 /* roadmap */
 const W=[
@@ -524,9 +522,9 @@ const W=[
 const wks=$('#wks'),fill=$('#fill'),wcard=$('#wcard'),finB=$('#finB'),ptb=$('#ptb'),rmw=$('#rmw');
 W.forEach((w,i)=>{const d=document.createElement('div');d.className='wk';d.textContent=i+1;wks.append(d)});
 const nodes=$$('.wk');
-const vis=watch($('#rm'));
+const rmEl=$('#rm');const inView=()=>{const r=rmEl.getBoundingClientRect();return r.bottom>0&&r.top<innerHeight};
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const wait=async ms=>{await sleep(ms);while(!vis.on||document.hidden)await sleep(250)};
+const wait=async ms=>{await sleep(ms);while(!inView()||document.hidden)await sleep(250)};
 const card=i=>{const c=document.createElement('div');c.className='wc';c.innerHTML=`<div class="wt"><small>Неделя ${i+1}</small>${W[i][0]}</div>`+W[i][1].map(t=>`<div class="task"><div class="ck"></div><span>${t}</span></div>`).join('');return c};
 if(RM){
  nodes.forEach(n=>n.className='wk done');fill.style.transform='scaleX(1)';ptb.classList.add('on');finB.classList.add('on');rmw.textContent='точка Б';
@@ -560,19 +558,28 @@ const lane=$('#lane'),pac=$('#pac'),strip=$('#strip');
 lane.innerHTML=tasks.map(t=>`<div class="it"><i></i>${t}</div>`).join('');
 const items=[...lane.children];let marks=[],W0=0;
 function measure(){const l=lane.getBoundingClientRect().left;marks=items.map(e=>{const r=e.firstElementChild.getBoundingClientRect();return r.left-l+r.width/2});W0=strip.clientWidth}
-measure();addEventListener('resize',measure);if(document.fonts)document.fonts.ready.then(measure);
+measure();
 if(RM){items.forEach(e=>e.classList.add('done'));pac.style.transform=`translateX(${Math.max(0,strip.clientWidth-60)}px)`}
 else{
- const sv=watch(strip);let x=-60,last=performance.now(),next=0;
- (function step(now){
-  const dt=Math.min(50,now-last);last=now;
-  if(sv.on){
-   x+=dt*.09;
-   if(x>W0+40){x=-60;next=0;items.forEach(e=>e.classList.remove('done'))}
-   pac.style.transform=`translateX(${x}px)`;
-   while(next<marks.length&&marks[next]<x+30){items[next].classList.add('done');next++}
-  }
-  requestAnimationFrame(step)})(last);
+ /* движение — на композиторе (WAAPI), не зависит от троттлинга rAF в iOS; галочки — по текущему времени анимации */
+ const SPEED=90; /* px в секунду */
+ let anim=null,dur=0,lastLoop=-1;
+ function start(){
+  measure();
+  const dist=W0+100;dur=dist/SPEED*1000;
+  if(anim)anim.cancel();
+  anim=pac.animate([{transform:'translateX(-60px)'},{transform:`translateX(${W0+40}px)`}],{duration:dur,iterations:Infinity,easing:'linear'});
+  lastLoop=-1;
+ }
+ start();
+ let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(start,200)});
+ if(document.fonts)document.fonts.ready.then(start);
+ setInterval(()=>{
+  if(!anim)return;
+  const t=anim.currentTime||0,loop=Math.floor(t/dur),x=-60+(t%dur)/dur*(W0+100);
+  if(loop!==lastLoop){items.forEach(e=>e.classList.remove('done'));lastLoop=loop}
+  items.forEach((e,i)=>{if(marks[i]<x+30&&!e.classList.contains('done'))e.classList.add('done')});
+ },80);
 }
 
 /* reveal */
