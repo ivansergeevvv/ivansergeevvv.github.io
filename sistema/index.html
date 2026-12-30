@@ -256,19 +256,27 @@ header.solid{background:rgba(6,26,48,.92);-webkit-backdrop-filter:blur(12px);bac
 .final .btn{width:100%}
 .final .micro{margin:12px auto 0;text-align:center}
 
-/* task lane with pac-man */
+/* task lane: Пакман стоит в центре, задачи едут через него */
 .strip{position:relative;z-index:99;background:var(--deep);border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);overflow:hidden;height:74px}
-.lane{position:absolute;left:0;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:30px;padding:0 24px;white-space:nowrap;width:max-content}
-.it{display:flex;align-items:center;gap:9px;font:400 15px "Russo One";color:#e5f0f8;transition:color 200ms ease}
-.it i{width:20px;height:20px;border-radius:50%;border:2.5px solid var(--gold);display:grid;place-items:center;flex:none;transition:background-color 180ms ease,border-color 180ms ease,transform 180ms var(--ease-out)}
-.it.done{color:#8fcaa0}
-.it.done i{background:var(--green);border-color:var(--green);transform:scale(1.1)}
-.it.done i::after{content:"";width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
-.pac{position:absolute;top:50%;left:0;width:44px;height:44px;margin-top:-22px;z-index:2;pointer-events:none;will-change:transform}
+.lane{position:absolute;inset:0;overflow:hidden}
+.lane.todo{clip-path:inset(0 0 0 50%)}
+.lane.done{clip-path:inset(0 50% 0 0)}
+.track2{position:absolute;left:0;top:50%;display:flex;width:max-content;transform:translate3d(0,-50%,0);animation:run 46s linear infinite}
+.track2 .grp{display:flex;align-items:center;gap:30px;padding-right:30px}
+@keyframes run{from{transform:translate3d(0,-50%,0)}to{transform:translate3d(-50%,-50%,0)}}
+.it{display:flex;align-items:center;gap:9px;font:400 15px "Russo One";white-space:nowrap}
+.it i{width:20px;height:20px;border-radius:50%;flex:none;display:grid;place-items:center}
+.todo .it{color:#e5f0f8}
+.todo .it i{border:2.5px solid #e0574f}
+.done .it{color:#8fcaa0}
+.done .it i{background:var(--green)}
+.done .it i::after{content:"";width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translate(1px,-1px)}
+.pac{position:absolute;top:50%;left:50%;width:44px;height:44px;margin:-22px 0 0 -22px;z-index:2;pointer-events:none}
 .pac s{position:absolute;left:0;width:44px;height:22px;background:var(--gold);text-decoration:none}
 .pac s:first-child{top:0;border-radius:22px 22px 0 0;transform-origin:50% 100%;animation:jawTop 150ms linear infinite alternate}
 .pac s:last-child{bottom:0;border-radius:0 0 22px 22px;transform-origin:50% 0;animation:jawBot 150ms linear infinite alternate}
 .pac s:first-child::after{content:"";position:absolute;left:22px;top:6px;width:6px;height:6px;border-radius:50%;background:var(--night)}
+.pac::before{content:"";position:absolute;right:44px;top:4px;bottom:4px;width:22px;background:linear-gradient(90deg,transparent,var(--deep));}
 @keyframes jawTop{from{transform:rotate(-32deg)}to{transform:rotate(0)}}
 @keyframes jawBot{from{transform:rotate(32deg)}to{transform:rotate(0)}}
 
@@ -288,7 +296,7 @@ footer a{color:#d7e8f5}
 @media (prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  .rv{transform:none;transition:opacity 300ms ease}
- .pac s{animation:none}
+ .pac s,.track2{animation:none}
  .float.ping::before{animation:none}
  .wc,.task,.finB{transition:opacity 200ms ease}
 }
@@ -465,7 +473,7 @@ footer a{color:#d7e8f5}
  </div>
 </section>
 
-<div class="strip" id="strip" aria-hidden="true"><div class="lane" id="lane"></div><div class="pac" id="pac"><s></s><s></s></div></div>
+<div class="strip" id="strip" aria-hidden="true"><div class="lane todo"><div class="track2"></div></div><div class="lane done"><div class="track2"></div></div><div class="pac"><s></s><s></s></div></div>
 <footer><div class="wrap"><span>© 2026 Иван Сергеев · Десантник о бизнесе</span><span><a href="../" target="_blank" rel="noopener">Основной сайт ↗</a> · <a href="https://t.me/ivansergeevlife" target="_blank" rel="noopener">Telegram-канал</a> · <a href="https://t.me/sergeev_feedback" target="_blank" rel="noopener">Отзывы</a></span></div></footer>
 </main>
 
@@ -552,35 +560,10 @@ if(RM){
  }
 })();
 
-/* task lane + pac-man */
+/* task lane: одинаковая лента в двух слоях — справа от Пакмана красные кружки, слева зелёные галочки */
 const tasks=['Диагностика','Цифры на одном экране','Минусовые позиции','План-факт','Найм ассистента','Делегирование','Контрольные точки','Скрипт продаж','Регламенты','Неделя без вас','Точки роста','План на квартал'];
-const lane=$('#lane'),pac=$('#pac'),strip=$('#strip');
-lane.innerHTML=tasks.map(t=>`<div class="it"><i></i>${t}</div>`).join('');
-const items=[...lane.children];let marks=[],W0=0;
-function measure(){const l=lane.getBoundingClientRect().left;marks=items.map(e=>{const r=e.firstElementChild.getBoundingClientRect();return r.left-l+r.width/2});W0=strip.clientWidth}
-measure();
-if(RM){items.forEach(e=>e.classList.add('done'));pac.style.transform=`translateX(${Math.max(0,strip.clientWidth-60)}px)`}
-else{
- /* движение — на композиторе (WAAPI), не зависит от троттлинга rAF в iOS; галочки — по текущему времени анимации */
- const SPEED=90; /* px в секунду */
- let anim=null,dur=0,lastLoop=-1;
- function start(){
-  measure();
-  const dist=W0+100;dur=dist/SPEED*1000;
-  if(anim)anim.cancel();
-  anim=pac.animate([{transform:'translateX(-60px)'},{transform:`translateX(${W0+40}px)`}],{duration:dur,iterations:Infinity,easing:'linear'});
-  lastLoop=-1;
- }
- start();
- let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(start,200)});
- if(document.fonts)document.fonts.ready.then(start);
- setInterval(()=>{
-  if(!anim)return;
-  const t=anim.currentTime||0,loop=Math.floor(t/dur),x=-60+(t%dur)/dur*(W0+100);
-  if(loop!==lastLoop){items.forEach(e=>e.classList.remove('done'));lastLoop=loop}
-  items.forEach((e,i)=>{if(marks[i]<x+30&&!e.classList.contains('done'))e.classList.add('done')});
- },80);
-}
+const grp='<div class="grp">'+tasks.map(t=>`<div class="it"><i></i>${t}</div>`).join('')+'</div>';
+$$('.track2').forEach(t=>t.innerHTML=grp+grp);
 
 /* reveal */
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
