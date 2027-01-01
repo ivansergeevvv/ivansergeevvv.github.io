@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Система 1.0 — 12-недельный спринт в фокус-группе предпринимателей</title>
-<meta name="description" content="Фокус-группа «Система 1.0» Ивана Сергеева: диагностика, дорожная карта, 8 встреч группы и месяц поддержки. Старт в первую неделю после 12 января. Набор до 31 декабря.">
+<meta name="description" content="Фокус-группа «Система 1.0» Ивана Сергеева: диагностика, дорожная карта, 8 встреч группы и месяц поддержки. Первая встреча 12–16 января, полный старт 18 января. Набор до 11 января.">
 <meta property="og:title" content="Система 1.0 — фокус-группа предпринимателей">
-<meta property="og:description" content="Дорожная карта от точки А до точки Б, 8 встреч группы и месяц поддержки. Набор до 31 декабря, мест мало.">
+<meta property="og:description" content="Дорожная карта от точки А до точки Б, 8 встреч группы и месяц поддержки. Старт 18 января, мест мало.">
 <meta property="og:image" content="https://ivansergeevvv.github.io/img/ivan.jpg">
 <meta name="theme-color" content="#061a30">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -238,6 +238,16 @@ header.solid{background:rgba(6,26,48,.92);-webkit-backdrop-filter:blur(12px);bac
  .jn:not(:last-child)::after{left:25px;right:auto;top:62px;bottom:6px;width:2px;height:auto;background:repeating-linear-gradient(180deg,rgba(244,184,28,.55) 0 4px,transparent 4px 12px)}
 }
 
+/* dates */
+.dates{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+@media(max-width:860px){.dates{grid-template-columns:1fr}}
+.dt{border-radius:var(--r);padding:26px;background:var(--paper);border:1px solid var(--line)}
+.dt .when{font:400 19px "Russo One";color:var(--navy);margin-bottom:14px}
+.dt p{color:var(--mut);font-size:16px}
+.dt.hl{background:var(--deep);border-color:var(--deep);color:#fff}
+.dt.hl .when{color:var(--gold)}
+.dt.hl p{color:#bcd6ea}
+
 /* faq */
 .faq details{border-bottom:1px solid var(--line);padding:20px 0}
 .faq summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:18px;align-items:center}
@@ -324,7 +334,7 @@ footer a{color:#d7e8f5}
  </svg>
  <div class="wrap in" id="heroIn">
   <div class="h-head">
-   <div class="meta"><span id="stLine">Набор до 31 декабря</span><span>Старт после 12 января</span></div>
+   <div class="meta"><span id="stLine">Набор до 11 января</span><span>Полный старт 18 января</span></div>
    <h1>Система <em>1.0</em></h1>
    <p class="sub">12-недельный спринт в фокус-группе предпринимателей</p>
    <p class="promise">Чтобы бизнес <b>перестал держаться только на вас</b>. Своя дорожная карта от точки А до точки Б и разбор каждую неделю в группе из 4–5 человек.</p>
@@ -343,7 +353,7 @@ footer a{color:#d7e8f5}
   <div class="h-act">
    <div class="seats"><div class="dots js-dots"></div><span class="js-seats"></span></div>
    <div class="timer js-timer"></div>
-   <div class="tcap js-tcap">до закрытия набора и спецусловий</div>
+   <div class="tcap js-tcap">до закрытия набора</div>
    <a class="btn main js-go" href="#"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.4c-.2 1.1-.9 1.3-1.8.8l-4.9-3.6-2.4 2.3c-.3.3-.5.5-1 .5l.4-5 9.1-8.2c.4-.4-.1-.6-.6-.2L6.2 13.1l-4.8-1.5c-1-.3-1.1-1 .2-1.5L20.5 2.9c.9-.3 1.7.2 1.4 1.4z"/></svg><span class="go-t">Записаться на бесплатную диагностику</span></a>
    <p class="micro">30–40 минут один на один. Посмотрим ваши цифры, а условия назову, только если группа вам подходит.</p>
    <a class="proof" href="#cases"><img src="../img/ava-butolin.jpg" alt=""><span><b>250 тыс → ~10 млн</b>заказов в месяц у Дмитрия, селлера сковородок</span></a>
@@ -375,6 +385,7 @@ footer a{color:#d7e8f5}
   </div>
   <div class="inside">
    <div class="rv"><i></i><p><b>Встреча группы раз в неделю.</b> <span>Онлайн, от 2 часов, у каждого свой разбор.</span></p></div>
+   <div class="rv"><i></i><p><b>Ежедневный отчёт план-факт.</b> <span>В чате группы: что сделано сегодня, инсайты дня, задачи на завтра.</span></p></div>
    <div class="rv"><i></i><p><b>Чат и личный контроль.</b> <span>Задачи между встречами не повисают.</span></p></div>
    <div class="rv"><i></i><p><b>Мышление.</b> <span>Без него любая система разваливается через месяц.</span></p></div>
    <div class="rv"><i></i><p><b>Приглашённые эксперты.</b> <span>Спикеры конференций, авторы книг, практики под запросы группы.</span></p></div>
@@ -437,6 +448,18 @@ footer a{color:#d7e8f5}
  </div>
 </section>
 
+<section id="start">
+ <div class="wrap">
+  <h2 class="rv">Даты старта</h2>
+  <p class="lead rv">Сначала собираемся и ставим цели, с понедельника — полный газ.</p>
+  <div class="dates">
+   <div class="dt rv"><div class="when">12–16 января</div><h3>Первая встреча группы</h3><p>Разбор каждого участника, декомпозиция целей, задачи на первую неделю. Дату выбираем так, чтобы смогли все. Если в будни кому-то неудобно, встречаемся в субботу, 16-го.</p></div>
+   <div class="dt rv"><div class="when">Вечер после встречи</div><h3>Первый отчёт</h3><p>Каждый пишет в чат группы: что сделано сегодня, инсайты дня и задачи на понедельник.</p></div>
+   <div class="dt rv hl"><div class="when">18 января, понедельник</div><h3>Полный газ</h3><p>Работаем по дорожной карте. Каждый день отчёт план-факт в чате, раз в неделю встреча группы.</p></div>
+  </div>
+ </div>
+</section>
+
 <section class="dark" id="join">
  <div class="wrap">
   <h2 class="rv">Как попасть в группу</h2>
@@ -448,14 +471,14 @@ footer a{color:#d7e8f5}
  </div>
 </section>
 
-<section class="faq" id="faq">
+<section class="faq paper" id="faq">
  <div class="wrap" style="max-width:900px">
   <h2 class="rv">Частые вопросы</h2>
-  <details class="rv"><summary>Сколько стоит участие?</summary><p>Условия называю на бесплатной диагностике: сначала смотрим, подходит ли вам группа. Для тех, кто приходит до 31 декабря включительно, действуют специальные условия.</p></details>
+  <details class="rv"><summary>Сколько стоит участие?</summary><p>Условия называю на бесплатной диагностике: сначала смотрим, подходит ли вам группа.</p></details>
   <details class="rv"><summary>Почему группа, а не один на один?</summary><p>В группе 4–5 предпринимателей. На каждой встрече у каждого свой разбор, и вы видите решения других. Личная связь со мной в чате остаётся.</p></details>
   <details class="rv"><summary>Мои цифры увидят другие участники?</summary><p>Работаем по договору и NDA. Чувствительные цифры разбираем один на один, в группе только то, чем вы готовы поделиться.</p></details>
   <details class="rv"><summary>Я не в Тольятти. Это для меня?</summary><p>Да. Все встречи группы проходят онлайн. Живые встречи — бонус для тех, кто рядом.</p></details>
-  <details class="rv"><summary>Сколько времени это займёт?</summary><p>Встреча группы раз в неделю, от 2 часов. Между встречами задачи по вашей карте, то есть работа над вашим же бизнесом.</p></details>
+  <details class="rv"><summary>Сколько времени это займёт?</summary><p>Встреча группы раз в неделю, от 2 часов, и короткий отчёт в чате каждый день. Между встречами задачи по вашей карте, то есть работа над вашим же бизнесом.</p></details>
  </div>
 </section>
 
@@ -466,7 +489,7 @@ footer a{color:#d7e8f5}
   <div class="box rv">
    <div class="seats"><div class="dots js-dots"></div><span class="js-seats"></span></div>
    <div class="timer js-timer"></div>
-   <div class="tcap js-tcap">до закрытия набора и спецусловий</div>
+   <div class="tcap js-tcap">до закрытия набора</div>
    <a class="btn main js-go" href="#"><span class="go-t">Записаться на бесплатную диагностику</span></a>
    <p class="micro">30–40 минут один на один. Условия назову, только если группа вам подходит.</p>
   </div>
@@ -483,7 +506,7 @@ footer a{color:#d7e8f5}
 (()=>{
 /* ===== НАСТРОЙКИ: меняем здесь ===== */
 const SEATS_TOTAL=5, SEATS_LEFT=2;
-const DEADLINE=new Date('2027-01-01T00:00:00+04:00'); // 00:00 1 января по Самаре = конец 31 декабря
+const DEADLINE=new Date('2027-01-12T00:00:00+04:00'); // 00:00 12 января по Самаре = конец 11 января
 const TG='ivan_sergeev_biz';
 const MSG_OPEN='СИСТЕМА. Хочу на бесплатную диагностику и в «Систему 1.0»';
 const MSG_WAIT='СИСТЕМА. Хочу в лист ожидания второго потока «Системы 1.0»';
